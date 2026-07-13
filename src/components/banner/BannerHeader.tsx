@@ -1,6 +1,7 @@
 import { useRef, useState } from "react";
 import { HiMenuAlt3, HiX } from "react-icons/hi";
 import { motion, AnimatePresence } from "motion/react";
+import { Link } from "react-router";
 import logo from "../../assets/logo.png";
 import NavDropdown from "../nav/NavDropdown";
 import {
@@ -23,20 +24,7 @@ const BannerHeader = () => {
       hasDropdown: true,
       data: TREKKING_DATA,
     },
-    {
-      id: "destinations",
-      name: "Destinations",
-      active: false,
-      hasDropdown: true,
-      data: DESTINATIONS_DATA,
-    },
-    {
-      id: "kili",
-      name: "Mount Kilimanjaro",
-      active: false,
-      hasDropdown: true,
-      data: MOUNT_KILI_DATA,
-    },
+
     { id: "zanzibar", name: "Zanzibar", active: false },
   ];
 
@@ -54,19 +42,20 @@ const BannerHeader = () => {
   return (
     <>
       <header className="absolute top-0 left-0 right-0 flex justify-between items-center px-6 md:px-12 py-5 z-10">
-        <motion.a
+        <motion.div
           initial={{ opacity: 0, x: -20 }}
           animate={{ opacity: 1, x: 0 }}
           transition={{ duration: 0.5 }}
-          href="/"
         >
-          <div className="w-16 h-10">
-            <img src={logo} alt="Logo" className="w-full h-full" />
-          </div>
-        </motion.a>
+          <Link to="/">
+            <div className="w-16 h-10">
+              <img src={logo} alt="Logo" className="w-full h-full" />
+            </div>
+          </Link>
+        </motion.div>
 
         {/* Desktop Navigation */}
-        <nav 
+        <nav
           className="hidden md:flex gap-8 items-center font-sans relative"
           onMouseLeave={handleMouseLeave}
         >
@@ -84,8 +73,8 @@ const BannerHeader = () => {
                   }
                 }}
               >
-                <a
-                  href={item.id === "home" ? "#" : `#/${item.id}`}
+                <Link
+                  to={item.id === "home" ? "/" : `/${item.id}`}
                   className={`text-sm font-medium transition-colors py-2 flex items-center gap-1 cursor-pointer ${
                     activeDropdown === item.id || item.active
                       ? "text-primary"
@@ -94,7 +83,7 @@ const BannerHeader = () => {
                 >
                   {item.name}
                   {item.hasDropdown && <span className="text-[10px]">▼</span>}
-                </a>
+                </Link>
               </div>
             ))}
           </div>
@@ -148,9 +137,9 @@ const BannerHeader = () => {
               className="absolute top-full left-0 right-0 bg-white shadow-lg flex flex-col items-center py-6 gap-6 md:hidden overflow-hidden"
             >
               {navItems.map((link) => (
-                <a
+                <Link
                   key={link.name}
-                  href="#"
+                  to={link.id === "home" ? "/" : `/${link.id}`}
                   onClick={() => setIsOpen(false)}
                   className={`text-sm font-medium flex items-center gap-1 transition-colors ${
                     link.active
@@ -160,7 +149,7 @@ const BannerHeader = () => {
                 >
                   {link.name}
                   {link.hasDropdown && <span className="text-[10px]">▼</span>}
-                </a>
+                </Link>
               ))}
               <button className="bg-transparent border la-muted-grey text-muted-grey px-5 py-2 cursor-pointer rounded text-sm hover:bg-muted-grey hover:text-white transition-all">
                 Contact Us

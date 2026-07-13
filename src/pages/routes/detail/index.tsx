@@ -189,13 +189,13 @@ const KilimanjaroRouteDetailPage: React.FC = () => {
               </p>
             </div>
             {/* Quick Pricing widget */}
-            {route.pricing?.["2_3_people"] && (
+            {/* {route.pricing?.["2_3_people"] && (
               <div className="bg-white/10 backdrop-blur-md border border-white/20 p-5 rounded-2xl text-white shadow-lg flex flex-col items-center justify-center min-w-[180px]">
                 <span className="text-xs font-bold text-gray-300 uppercase tracking-wider">Starting From</span>
                 <span className="text-3xl font-black mt-1">${route.pricing["2_3_people"]}</span>
                 <span className="text-[10px] text-gray-300 font-semibold mt-1">per person (group price)</span>
               </div>
-            )}
+            )} */}
           </div>
         </div>
       </section>
@@ -431,7 +431,7 @@ const KilimanjaroRouteDetailPage: React.FC = () => {
               {/* PANEL 3: PRICING & INCLUSIONS */}
               {activeTab === "pricing" && (
                 <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} className="space-y-8">
-                  {route.pricing && (
+                  {/* {route.pricing && (
                     <div>
                       <h3 className="text-2xl font-black text-deep-charcoal mb-4 flex items-center gap-2">
                         <FaDollarSign className="text-primary" />
@@ -456,7 +456,7 @@ const KilimanjaroRouteDetailPage: React.FC = () => {
                         </div>
                       </div>
                     </div>
-                  )}
+                  )} */}
 
                   {/* Included / Excluded columns */}
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-8 border-t border-gray-100 pt-8">

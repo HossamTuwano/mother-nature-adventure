@@ -11,25 +11,25 @@ export const TREKKING_DATA = [
     links: [
       {
         label: "Machame Route",
-        path: "/src/assets/img/materuni.jpg",
+        path: "/routes/machame-7-day",
         description: "The most popular route",
         image: `${CDN_URL}/src/assets/img/machame.jpg`,
       },
       {
         label: "Lemosho Route",
-        path: "/routes/lemosho",
+        path: "/routes/lemosho-7-day",
         description: "A more scenic approach",
         image: `${CDN_URL}/src/assets/img/lemosho.jpg`,
       },
       {
         label: "Marangu Route",
-        path: "/routes/marangu",
+        path: "/routes/marangu-5-day",
         description: "The classic comfort route",
         image: `${CDN_URL}/src/assets/img/marangu.png`,
       },
       {
         label: "Rongai Route",
-        path: "/routes/rongai",
+        path: "/routes/rongai-6-day",
         description: "The quietest path",
         image: `${CDN_URL}/src/assets/img/rongai.png`,
       },
@@ -66,19 +66,19 @@ export const MOUNT_KILI_DATA = [
     links: [
       {
         label: "Machame",
-        path: "/kili/machame",
+        path: "/routes/machame-7-day",
         description: "The scenic route",
         image: `${CDN_URL}/src/assets/img/materuni.jpg`,
       },
       {
         label: "Lemosho",
-        path: "/kili/lemosho",
+        path: "/routes/lemosho-7-day",
         description: "Gradual ascent",
         image: `${CDN_URL}/src/assets/img/lemosho.jpg`,
       },
       {
         label: "Marangu",
-        path: "/kili/marangu",
+        path: "/routes/marangu-5-day",
         description: "Hut accommodations",
         image: `${CDN_URL}/src/assets/img/marangu.png`,
       },
