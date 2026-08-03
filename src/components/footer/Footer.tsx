@@ -5,6 +5,7 @@ import {
   FaTwitter,
   FaLinkedinIn,
   FaArrowLeft,
+  FaWhatsapp,
 } from "react-icons/fa";
 
 const Footer = () => {
@@ -72,11 +73,13 @@ const Footer = () => {
               journey.
             </p>
             <div className="flex gap-4 pt-4">
-              {[FaFacebookF, FaInstagram, FaTwitter, FaLinkedinIn].map(
+              {[FaFacebookF, FaInstagram, FaTwitter, FaLinkedinIn, FaWhatsapp].map(
                 (Icon, i) => (
                   <motion.a
                     key={i}
-                    href="#"
+                    href={Icon === FaWhatsapp ? "https://wa.me/255748157630" : "#"}
+                    target={Icon === FaWhatsapp ? "_blank" : undefined}
+                    rel={Icon === FaWhatsapp ? "noopener noreferrer" : undefined}
                     whileHover={{ y: -3, color: "#4ade80" }}
                     className="w-10 h-10 rounded-full border border-gray-700 flex items-center justify-center text-gray-400 transition-colors"
                   >

@@ -1,7 +1,7 @@
 import React, { useEffect } from "react";
 import Navbar from "../../components/nav/Navbar";
 import Footer from "../../components/footer/Footer";
-import { motion } from "framer-motion";
+import { motion } from "motion/react";
 import KilimanjaroRouteCard from "../../components/routes/KilimanjaroRouteCard";
 import RouteComparisonTable from "../../components/routes/RouteComparisonTable";
 const CDN_URL = import.meta.env.VITE_CDN_URL;

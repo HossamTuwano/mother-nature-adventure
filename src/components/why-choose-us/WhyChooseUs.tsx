@@ -145,6 +145,7 @@ const WhyChooseUs: React.FC = () => {
         className="fixed bottom-8 right-8 z-50 bg-[#25D366] text-white px-5 py-3 rounded-full flex items-center gap-3 cursor-pointer shadow-2xl hover:bg-[#1ebd57] transition-colors duration-300"
         whileHover={{ scale: 1.05 }}
         whileTap={{ scale: 0.95 }}
+        onClick={() => window.open("https://wa.me/255748157630", "_blank")}
       >
         <FaWhatsapp />
         <span className="font-semibold text-sm">WhatsApp Us</span>
