@@ -29,9 +29,10 @@ const KilimanjaroRouteCard: React.FC<KilimanjaroRouteCardProps> = ({
 
   return (
     <motion.div
-      initial={{ opacity: 0, y: 20 }}
+      initial={{ opacity: 0, y: 30 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true }}
+      transition={{ type: "spring", stiffness: 120, damping: 14 }}
       className="group bg-white border border-muted-grey rounded-3xl overflow-hidden hover:shadow-xl transition-all duration-300 flex flex-col"
     >
       {/* Image Section */}

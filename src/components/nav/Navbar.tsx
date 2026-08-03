@@ -1,13 +1,14 @@
 import React, { useState, useRef, useEffect } from "react";
 import { motion } from "motion/react";
-import { useNavigate } from "react-router";
+import { useNavigate, Link, useLocation } from "react-router";
 import NavDropdown from "./NavDropdown";
-import { TREKKING_DATA, MOUNT_KILI_DATA, DESTINATIONS_DATA } from "./navData";
+import { TREKKING_DATA } from "./navData";
 import logo from "../../assets/logo.png";
 
 
 const Navbar: React.FC = () => {
   const navigate = useNavigate();
+  const location = useLocation();
   const [activeDropdown, setActiveDropdown] = useState<string | null>(null);
   const [isScrolled, setIsScrolled] = useState(false);
   const timeoutRef = useRef<any>(null);
@@ -22,9 +23,10 @@ const Navbar: React.FC = () => {
   }, []);
 
   const navItems = [
-    { id: "trekking", label: "Mount Trekking", data: TREKKING_DATA },
-    { id: "kili", label: "Mount Kilimanjaro", data: MOUNT_KILI_DATA },
-    { id: "destinations", label: "Destinations", data: DESTINATIONS_DATA },
+    { id: "home", label: "Home", path: "/" },
+    { id: "safaris", label: "Safaris", path: "/safaris" },
+    { id: "trekking", label: "Mount Trekking", data: TREKKING_DATA, path: "/routes" },
+    { id: "zanzibar", label: "Zanzibar", path: "/zanzibar" },
   ];
 
   const handleMouseEnter = (id: string) => {
@@ -72,24 +74,42 @@ const Navbar: React.FC = () => {
           className="hidden md:flex items-center gap-8"
           onMouseLeave={handleMouseLeave}
         >
-          {navItems.map((item) => (
-            <div
-              key={item.id}
-              className="relative"
-              onMouseEnter={() => handleMouseEnter(item.id)}
-            >
-              <motion.a
-                href="#"
-                className={`text-sm font-medium transition-colors py-2 ${
-                  activeDropdown === item.id
-                    ? "text-primary"
-                    : "text-gray-600 hover:text-primary"
-                }`}
+          {navItems.map((item) => {
+            const isActive =
+              item.path === "/"
+                ? location.pathname === "/"
+                : item.path === "/safaris"
+                ? location.pathname.startsWith("/safari")
+                : item.path
+                ? location.pathname.startsWith(item.path)
+                : false;
+
+            return (
+              <div
+                key={item.id}
+                className="relative"
+                onMouseEnter={() => {
+                  if (item.data) {
+                    handleMouseEnter(item.id);
+                  } else {
+                    if (timeoutRef.current) clearTimeout(timeoutRef.current);
+                    setActiveDropdown(null);
+                  }
+                }}
               >
-                {item.label}
-              </motion.a>
-            </div>
-          ))}
+                <Link
+                  to={item.path || "#"}
+                  className={`text-sm font-medium transition-colors py-2 ${
+                    isActive || activeDropdown === item.id
+                      ? "text-primary font-bold"
+                      : "text-gray-600 hover:text-primary"
+                  }`}
+                >
+                  {item.label}
+                </Link>
+              </div>
+            );
+          })}
         </div>
 
         {/* Right side action */}

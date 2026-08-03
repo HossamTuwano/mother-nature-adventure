@@ -1,0 +1,1441 @@
+[
+  {
+    "id": "2-day-lake-manyara-tarangire",
+    "title": "Lake Manyara & Tarangire National Park",
+    "duration": "2 Days",
+    "tagline": "Taste of Africa Safari",
+    "description": "A perfect safari for those with limited time who still want a taste of Tanzanian wildlife. Visit Lake Manyara National Park, famous for its tree-climbing lions and over 400 bird species, then witness Tanzania's largest concentration of elephants at Tarangire National Park.",
+    "highlights": [
+      "Tree-climbing lions at Lake Manyara",
+      "Over 400 bird species including flamingos, pelicans and storks",
+      "Up to 300 elephants at Tarangire",
+      "Rare species: Greater Kudu, Fringed-eared Oryx and Gerenuk"
+    ],
+    "imageSrc": "/assets/img/tarangire-1.jpg",
+    "features": ["Short Break", "Bird Watching", "Elephants"],
+    "parks": ["Lake Manyara National Park", "Tarangire National Park"],
+    "itinerary": [
+      {
+        "day": 0,
+        "title": "Arrival",
+        "description": "Arrival at Kilimanjaro International Airport. Transfer to hotel in Moshi/Arusha (approximately 45 minutes). Safari guide briefing.",
+        "accommodation": "Hotel in Moshi/Arusha"
+      },
+      {
+        "day": 1,
+        "title": "Lake Manyara National Park",
+        "description": "After breakfast, drive approximately 3 hours to Lake Manyara National Park in the Great Rift Valley. Full day game drive. The park is dominated by the lake, attracting large colonies of water birds including flamingos, cormorants, pelicans, and storks — over 400 species in total. Famous for tree-climbing lions found in the central and open parts of the park. Also see elephants, zebras, giraffes, buffaloes, and hippos. Late afternoon drive to the outskirts of the Ngorongoro Crater rim for dinner and overnight.",
+        "meals": ["Breakfast", "Lunch", "Dinner"],
+        "main_destination": "Lake Manyara National Park",
+        "wildlife": {
+          "Elephant": "Abundant",
+          "Giraffe": "Common",
+          "Lion": "Common",
+          "Buffalo": "Common",
+          "Zebra": "Abundant",
+          "Wildebeest": "Abundant"
+        },
+        "accommodation_options": {
+          "mid_range": "Marera Valley Lodge",
+          "luxury": "Ngorongoro Coffee Lodge"
+        }
+      },
+      {
+        "day": 2,
+        "title": "Tarangire National Park – Moshi",
+        "description": "Early morning drive to Tarangire National Park, known for its giant baobab trees and massive elephant herds. Sparse Acacia woodland and giant African Baobab trees with huge swamp areas in the south. Up to 300 elephants searching for underground streams in dry riverbeds. Migratory wildebeest, zebra, and buffalo crowd the shrinking lagoons. Possible sighting of tree-climbing African pythons. Home to rare species including the Greater Kudu, Fringed-eared Oryx, and Gerenuk. Full game drive with picnic lunch, then depart to Moshi.",
+        "meals": ["Breakfast", "Lunch"],
+        "main_destination": "Tarangire National Park",
+        "wildlife": {
+          "Elephant": "Abundant",
+          "Hippo": "Common",
+          "Giraffe": "Common",
+          "Lion": "Common",
+          "Buffalo": "Common",
+          "Zebra": "Abundant",
+          "Wildebeest": "Abundant"
+        }
+      },
+      {
+        "day": 3,
+        "title": "Departure",
+        "description": "Transfer to Kilimanjaro International Airport for flight home."
+      }
+    ],
+    "included": [
+      "All park fees and emergency evacuation insurance",
+      "English-speaking guide",
+      "Unlimited mileage Toyota Land Cruiser 4x4 with pop-up roof, 6 window seats, power adapters and refrigerator",
+      "Full board accommodations on safari as per itinerary",
+      "Meals as specified (special diets catered: vegetarian, vegan, gluten-free)",
+      "Camping equipment (dome tent, mattress and sleeping bag)",
+      "Birds and animal field guidebook",
+      "A pair of binoculars",
+      "Government taxes",
+      "Airport transfer"
+    ],
+    "excluded": [
+      "Personal items (cameras, visa, medical/travel insurance)",
+      "Alcoholic drinks",
+      "Pre/post accommodation (available on request)",
+      "Tips for guide and cook",
+      "International flights"
+    ],
+    "tipping_guide": {
+      "guide_per_day": 20,
+      "cook_per_day": 15,
+      "currency": "USD",
+      "note": "Divided by everyone in the vehicle"
+    },
+    "suggested_to_bring": [
+      "Extra binoculars",
+      "Camera",
+      "Sunglasses",
+      "Hat and sunscreen",
+      "Mosquito repellent",
+      "Warm clothes for early mornings at Ngorongoro Crater",
+      "Cool comfortable clothes for daytime"
+    ]
+  },
+  {
+    "id": "2-day-tarangire-ngorongoro",
+    "title": "Tarangire National Park & Ngorongoro Crater",
+    "duration": "2 Days",
+    "tagline": "Flavor of Tanzania Safari",
+    "description": "A compact safari for those with limited time who want a genuine flavor of Tanzania. Witness the largest elephant concentration in Tanzania at Tarangire National Park, then descend into one of Africa's seven natural wonders — the Ngorongoro Crater, a UNESCO World Heritage Site.",
+    "highlights": [
+      "Up to 300 elephants at Tarangire",
+      "Ngorongoro Crater — one of Africa's seven natural wonders",
+      "UNESCO World Heritage Site",
+      "Big Five including rare black rhino in the crater"
+    ],
+    "imageSrc": "/assets/img/manyara-2.jpg",
+    "features": ["Short Break", "Big Five", "UNESCO Site"],
+    "parks": ["Tarangire National Park", "Ngorongoro Crater"],
+    "itinerary": [
+      {
+        "day": 0,
+        "title": "Arrival",
+        "description": "Arrival at Kilimanjaro International Airport. Transfer to hotel in Moshi (approximately 45 minutes). Safari guide briefing.",
+        "accommodation": "Hotel in Moshi"
+      },
+      {
+        "day": 1,
+        "title": "Tarangire National Park",
+        "description": "Morning pickup from hotel. Drive to Tarangire National Park, known for its giant baobab trees and large elephant herds. Up to 300 elephants can be found searching for underground streams in dry riverbeds. Migratory wildebeest, zebra, and buffalo crowd the shrinking lagoons. Afternoon game drive with picnic lunch. Late afternoon drive to the rim of Ngorongoro Crater for dinner and overnight.",
+        "meals": ["Lunch", "Dinner"],
+        "main_destination": "Tarangire National Park",
+        "wildlife": {
+          "Elephant": "Abundant",
+          "Hippo": "Common",
+          "Giraffe": "Common",
+          "Lion": "Common",
+          "Buffalo": "Common",
+          "Zebra": "Abundant",
+          "Wildebeest": "Abundant"
+        },
+        "accommodation_options": {
+          "mid_range": "Marera Valley Lodge",
+          "luxury": "Ngorongoro Coffee Lodge"
+        }
+      },
+      {
+        "day": 2,
+        "title": "Ngorongoro Crater – Moshi",
+        "description": "Early morning descent of the 600m crater walls to the crater floor — one of Africa's seven natural wonders and a UNESCO World Heritage Site. Full day game drive on the crater floor. Year-round resident wildlife including lion, elephant, rhino, buffalo, wildebeest, zebra, reedbuck, Thompson's gazelle, warthog, hippo, hyena, cheetah, and leopard. Lunch at the hippo pool picnic site. Late afternoon depart to Moshi.",
+        "meals": ["Breakfast", "Lunch"],
+        "main_destination": "Ngorongoro Crater",
+        "crater_depth_m": 600,
+        "wildlife": {
+          "Elephant": "Abundant",
+          "Giraffe": "Common",
+          "Lion": "Common",
+          "Buffalo": "Common",
+          "Zebra": "Abundant",
+          "Wildebeest": "Abundant",
+          "Cheetah": "Common",
+          "Hippo": "Common",
+          "Hyena": "Common",
+          "Leopard": "Occasional",
+          "Black Rhino": "Rare",
+          "Wild Dog": "Rare"
+        }
+      },
+      {
+        "day": 3,
+        "title": "Departure",
+        "description": "Transfer to Kilimanjaro International Airport for flight home."
+      }
+    ],
+    "included": [
+      "All park fees and emergency evacuation insurance",
+      "English-speaking guide",
+      "Unlimited mileage Toyota Land Cruiser 4x4 with pop-up roof, 6 window seats, power adapters and refrigerator",
+      "Full board accommodations as specified in itinerary",
+      "Meals as specified (special diets catered: vegetarian, vegan, gluten-free)",
+      "Camping equipment (dome tent, mattress and sleeping bag)",
+      "Drinking water, thermos with hot tea/coffee, 24/7 phone support",
+      "Birds and animal field guidebook",
+      "A pair of binoculars",
+      "Government taxes"
+    ],
+    "excluded": [
+      "Personal items (cameras, visa, medical/travel insurance)",
+      "Alcoholic drinks",
+      "Pre/post accommodation and airport transfers (available on request)",
+      "Tips for guide and cook",
+      "International flights"
+    ],
+    "tipping_guide": {
+      "guide_per_day": 20,
+      "cook_per_day": 15,
+      "currency": "USD",
+      "note": "Divided by everyone in the vehicle"
+    },
+    "suggested_to_bring": [
+      "Extra binoculars",
+      "Camera",
+      "Sunglasses",
+      "Hat and sunscreen",
+      "Mosquito repellent",
+      "Warm clothes for early mornings at Ngorongoro Crater",
+      "Cool comfortable clothes for daytime"
+    ]
+  },
+  {
+    "id": "3-day-tarangire-ngorongoro-lake-manyara",
+    "title": "Tarangire, Ngorongoro Crater & Lake Manyara National Park",
+    "duration": "3 Days",
+    "tagline": "Classic Safari Adventure",
+    "description": "A classic safari adventure introducing Tanzania's finest wildlife. Witness the largest elephant concentration at Tarangire, descend into the Ngorongoro Crater — one of Africa's seven natural wonders — and finish with the tree-climbing lions and over 400 bird species at Lake Manyara National Park.",
+    "highlights": [
+      "Tanzania's largest elephant herds at Tarangire",
+      "Ngorongoro Crater with an estimated 30,000 animals",
+      "Rare black rhino sightings in the crater",
+      "Tree-climbing lions and 400+ bird species at Lake Manyara"
+    ],
+    "imageSrc": "/assets/img/tarangire-2.jpg",
+    "features": ["Classic Safari", "Big Five", "Bird Watching"],
+    "parks": ["Tarangire National Park", "Ngorongoro Crater", "Lake Manyara National Park"],
+    "itinerary": [
+      {
+        "day": 0,
+        "title": "Arrival",
+        "description": "Arrival at Kilimanjaro International Airport. Transfer to hotel in Moshi (approximately 45 minutes). Safari guide briefing.",
+        "accommodation": "Hotel in Moshi"
+      },
+      {
+        "day": 1,
+        "title": "Tarangire National Park",
+        "description": "Morning pickup from hotel in Moshi/Arusha. Drive to Tarangire National Park, known for its giant baobab trees and massive elephant herds. Up to 300 elephants searching for underground streams. Migratory wildebeest, zebra, and buffalo crowd the lagoons. Home to rare species: the Greater Kudu, Fringed-eared Oryx, and Ashy Starlings. Afternoon game drive with picnic lunch. Evening drive to accommodation.",
+        "meals": ["Breakfast", "Lunch", "Dinner"],
+        "main_destination": "Tarangire National Park",
+        "wildlife": {
+          "Elephant": "Abundant",
+          "Hippo": "Common",
+          "Giraffe": "Common",
+          "Lion": "Common",
+          "Buffalo": "Common",
+          "Zebra": "Abundant",
+          "Wildebeest": "Abundant"
+        },
+        "accommodation_options": {
+          "mid_range": "Marera Valley Lodge",
+          "luxury": "Ngorongoro Coffee Lodge"
+        }
+      },
+      {
+        "day": 2,
+        "title": "Ngorongoro Crater",
+        "description": "Early morning descent of the 600m crater walls. Full day game drive on the crater floor — UNESCO World Heritage Site and one of Africa's seven natural wonders. Home to an estimated 30,000 animals including some of Tanzania's last remaining black rhino. Wildlife includes wildebeest, zebra, buffalo, eland, warthog, hippo, elephant, lions, hyenas, jackals, cheetahs, and leopard. Picnic lunch in the crater. Late afternoon ascent to crater rim for dinner and overnight.",
+        "meals": ["Breakfast", "Lunch", "Dinner"],
+        "main_destination": "Ngorongoro Crater",
+        "crater_depth_m": 600,
+        "wildlife": {
+          "Elephant": "Abundant",
+          "Giraffe": "Common",
+          "Lion": "Common",
+          "Buffalo": "Common",
+          "Zebra": "Abundant",
+          "Wildebeest": "Abundant",
+          "Cheetah": "Common",
+          "Hippo": "Common",
+          "Hyena": "Common",
+          "Leopard": "Occasional",
+          "Black Rhino": "Rare",
+          "Wild Dog": "Rare"
+        },
+        "accommodation_options": {
+          "mid_range": "Marera Valley Lodge",
+          "luxury": "Ngorongoro Coffee Lodge"
+        }
+      },
+      {
+        "day": 3,
+        "title": "Lake Manyara National Park – Moshi",
+        "description": "Morning drive to Lake Manyara National Park in the Great Rift Valley. Famous for tree-climbing lions and its soda-ash lake. Forest habitat with elephants, giraffes, baboons, blue monkeys, and bushbuck. Over 400 bird species on the lake shores including pink flamingos. Game drive with picnic lunch. Late afternoon depart to Moshi.",
+        "meals": ["Breakfast", "Lunch"],
+        "main_destination": "Lake Manyara National Park",
+        "wildlife": {
+          "Elephant": "Abundant",
+          "Giraffe": "Common",
+          "Lion": "Common",
+          "Buffalo": "Common",
+          "Zebra": "Abundant",
+          "Wildebeest": "Abundant"
+        }
+      },
+      {
+        "day": 4,
+        "title": "Departure",
+        "description": "Transfer to Kilimanjaro International Airport for flight home."
+      }
+    ],
+    "included": [
+      "All park fees and emergency evacuation insurance",
+      "English-speaking guide",
+      "Unlimited mileage Toyota Land Cruiser 4x4 with pop-up roof, 6 window seats, power adapters and refrigerator",
+      "Full board accommodations as specified in itinerary",
+      "Meals as specified (special diets catered: vegetarian, vegan, gluten-free)",
+      "Camping equipment (dome tent, mattress and sleeping bag)",
+      "Drinking water, thermos with hot tea/coffee, 24/7 phone support",
+      "Birds and animal field guidebook",
+      "A pair of binoculars",
+      "Airport transfer",
+      "Government taxes"
+    ],
+    "excluded": [
+      "Personal items (cameras, visa, medical/travel insurance)",
+      "Alcoholic drinks",
+      "Pre/post accommodation (available on request)",
+      "Tips for guide and cook",
+      "International flights"
+    ],
+    "tipping_guide": {
+      "guide_per_day": 20,
+      "cook_per_day": 15,
+      "currency": "USD",
+      "note": "Divided by everyone in the vehicle"
+    },
+    "suggested_to_bring": [
+      "Extra binoculars",
+      "Camera",
+      "Sunglasses",
+      "Hat and sunscreen",
+      "Mosquito repellent",
+      "Warm clothes for early mornings at Ngorongoro Crater",
+      "Cool comfortable clothes for daytime"
+    ]
+  },
+  {
+    "id": "3-day-ngorongoro-serengeti",
+    "title": "Ngorongoro & Serengeti National Park",
+    "duration": "3 Days",
+    "tagline": "Ngorongoro & Serengeti Safari",
+    "description": "A combination of two of Tanzania's greatest parks, maximizing the diversity of wildlife, scenery, and habitats. Descend into the Ngorongoro Crater then head to the world-famous Serengeti, home to the great wildebeest migration and abundant resident wildlife year-round.",
+    "highlights": [
+      "Full day game drive in Ngorongoro Crater",
+      "The great wildebeest migration in the Serengeti",
+      "Optional visit to Olduvai Gorge — famous archaeological site",
+      "Predator sightings on morning game drive back through Ngorongoro"
+    ],
+    "imageSrc": "/assets/img/serengeti-1.jpg",
+    "features": ["Great Migration", "Big Five", "UNESCO Site"],
+    "parks": ["Ngorongoro Crater", "Serengeti National Park"],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Moshi – Ngorongoro Crater",
+        "description": "Morning drive to Ngorongoro Conservation Area. Descend to the crater floor — one of Africa's seven natural wonders and a UNESCO World Heritage Site. Full day game drive. Search for rhinos, elephants, lions, buffaloes, zebras, impalas, and gerenuks. Birdlife includes flamingos, pelicans, and Egyptian geese at Lake Magadi on the crater floor. Picnic lunch at Hippo pool picnic site. Late afternoon ascent to crater rim for dinner and overnight.",
+        "meals": ["Lunch", "Dinner"],
+        "main_destination": "Ngorongoro Crater",
+        "crater_depth_m": 600,
+        "wildlife": {
+          "Elephant": "Abundant",
+          "Giraffe": "Common",
+          "Lion": "Common",
+          "Buffalo": "Common",
+          "Zebra": "Abundant",
+          "Wildebeest": "Abundant",
+          "Cheetah": "Common",
+          "Hippo": "Common",
+          "Hyena": "Common",
+          "Leopard": "Occasional",
+          "Black Rhino": "Rare",
+          "Wild Dog": "Rare"
+        },
+        "accommodation_options": {
+          "mid_range": "Ngorongoro Safari Lodge",
+          "luxury": "Ngorongoro Serena Lodge"
+        }
+      },
+      {
+        "day": 2,
+        "title": "Serengeti National Park",
+        "description": "After breakfast, depart for the Serengeti — Tanzania's first gazetted national park and one of the most famous in Africa. Home to the great migration of over one million wildebeest and zebra. Resident wildlife includes buffaloes, elephants, cheetahs, lions, baboons, zebras, and over 350 bird species. Full day game drive. Evening sunset views before dinner and overnight.",
+        "meals": ["Breakfast", "Lunch", "Dinner"],
+        "main_destination": "Serengeti National Park",
+        "wildlife": {
+          "Elephant": "Abundant",
+          "Giraffe": "Common",
+          "Lion": "Common",
+          "Buffalo": "Common",
+          "Zebra": "Abundant",
+          "Wildebeest": "Abundant",
+          "Cheetah": "Common",
+          "Hippo": "Common",
+          "Hyena": "Common",
+          "Leopard": "Occasional",
+          "Black Rhino": "Rare",
+          "Wild Dog": "Rare"
+        },
+        "accommodation_options": {
+          "mid_range": "Serengeti Luxury Heritage Camp",
+          "luxury": "Kubu Kubu Tented Lodge"
+        }
+      },
+      {
+        "day": 3,
+        "title": "Serengeti – Moshi/Arusha",
+        "description": "Morning game drive in the Serengeti at sunrise. Depart, crossing through the Ngorongoro Conservation Area with chances of spotting lions and other predators on their morning hunt. Optional visit to Olduvai Gorge where human fossils were discovered, suggesting mankind originated in Africa. Exit via Ngorongoro Gate toward Moshi.",
+        "meals": ["Breakfast", "Lunch"],
+        "optional_activities": ["Visit to Olduvai Gorge"]
+      }
+    ],
+    "included": [
+      "All park fees and emergency evacuation insurance",
+      "English-speaking guide",
+      "Unlimited mileage Toyota Land Cruiser 4x4 with pop-up roof, 6 window seats, power adapters and refrigerator",
+      "Meals as specified (special diets catered: vegetarian, vegan, gluten-free)",
+      "Drinking water, thermos with hot tea/coffee, 24/7 phone support",
+      "Birds and animal field guidebook",
+      "A pair of binoculars",
+      "Airport transfer",
+      "Government taxes"
+    ],
+    "excluded": [
+      "Personal items (cameras, visa, medical/travel insurance)",
+      "Alcoholic drinks",
+      "Pre/post accommodation (available on request)",
+      "Tips for guide and cook",
+      "International flights",
+      "Optional activities such as hot air balloon rides"
+    ],
+    "tipping_guide": {
+      "guide_per_day": 20,
+      "cook_per_day": 15,
+      "currency": "USD",
+      "note": "Divided by everyone in the vehicle"
+    },
+    "suggested_to_bring": [
+      "Extra binoculars",
+      "Camera",
+      "Sunglasses",
+      "Hat and sunscreen",
+      "Mosquito repellent",
+      "Warm clothes for early mornings at Ngorongoro Crater",
+      "Cool comfortable clothes for daytime"
+    ]
+  },
+  {
+    "id": "4-day-lake-manyara-ngorongoro-tarangire",
+    "title": "Lake Manyara, Ngorongoro Crater & Tarangire National Park",
+    "duration": "4 Days",
+    "tagline": "Tanzania Cultural & Wildlife Safari",
+    "description": "A safari that blends Tanzania's best wildlife with authentic cultural experiences. Visit Lake Manyara for tree-climbing lions and birdlife, descend into the Ngorongoro Crater, experience a Maasai village encounter, and explore Tarangire's legendary elephant herds.",
+    "highlights": [
+      "Tree-climbing lions at Lake Manyara",
+      "Ngorongoro Crater — UNESCO World Heritage Site",
+      "Authentic Maasai village cultural experience",
+      "Up to 300 elephants at Tarangire",
+      "Optional walking safari at Tarangire boundary"
+    ],
+    "imageSrc": "/assets/img/manyara-3.jpg",
+    "features": ["Cultural Experience", "Big Five", "Bird Watching"],
+    "parks": ["Lake Manyara National Park", "Ngorongoro Crater", "Tarangire National Park"],
+    "itinerary": [
+      {
+        "day": 0,
+        "title": "Arrival",
+        "description": "Arrival at Kilimanjaro International Airport. Transfer to hotel in Moshi (approximately 45 minutes). Safari guide briefing.",
+        "accommodation": "Hotel in Moshi"
+      },
+      {
+        "day": 1,
+        "title": "Lake Manyara National Park",
+        "description": "Morning pickup and drive to Lake Manyara National Park in the Great Rift Valley. Welcomed by the Rift Valley Escarpment view and baboons at the entrance. Famous for tree-climbing lions and its soda-ash lake. Forest habitat with elephants, giraffes, baboons, blue monkeys, and bushbuck. Over 400 bird species on the lake shores including pink flamingos. Picnic lunch. Evening drive to campsite for dinner and overnight.",
+        "meals": ["Breakfast", "Lunch", "Dinner"],
+        "main_destination": "Lake Manyara National Park",
+        "wildlife": {
+          "Elephant": "Abundant",
+          "Giraffe": "Common",
+          "Lion": "Common",
+          "Buffalo": "Common",
+          "Zebra": "Abundant",
+          "Wildebeest": "Abundant"
+        },
+        "accommodation_options": {
+          "camping": "Migombani Campsite",
+          "lodge": "Country Lodge"
+        }
+      },
+      {
+        "day": 2,
+        "title": "Ngorongoro Crater",
+        "description": "Early morning drive to descend the 600m crater walls. UNESCO World Heritage Site and one of Africa's seven natural wonders. Wildlife includes lion, leopard, zebra, elephant, African buffalo, warthog, hyena, wild dogs, rare black rhino, wildebeest, and over 350 bird species. Picnic lunch along the hippo pool. Late afternoon ascent to crater rim for dinner and overnight.",
+        "meals": ["Breakfast", "Lunch", "Dinner"],
+        "main_destination": "Ngorongoro Crater",
+        "crater_depth_m": 600,
+        "wildlife": {
+          "Elephant": "Abundant",
+          "Giraffe": "Common",
+          "Lion": "Common",
+          "Buffalo": "Common",
+          "Zebra": "Abundant",
+          "Wildebeest": "Abundant",
+          "Cheetah": "Common",
+          "Hippo": "Common",
+          "Hyena": "Common",
+          "Leopard": "Occasional",
+          "Black Rhino": "Rare",
+          "Wild Dog": "Rare"
+        },
+        "accommodation_options": {
+          "camping": "Migombani Campsite",
+          "lodge": "Country Lodge"
+        }
+      },
+      {
+        "day": 3,
+        "title": "Maasai Village & Tarangire National Park",
+        "description": "Morning visit to an authentic Maasai village. Experience their daily cultural life, traditional dwellings, singing and dancing ceremonies, and the famous Maasai warrior jumping. Then drive to Tarangire National Park. Giant baobab trees and Acacia woodland. Up to 300 elephants in the dry riverbeds. Migratory wildebeest, zebra, and buffalo. Possible sighting of tree-climbing African pythons. Rare species: Greater Kudu, Fringed-eared Oryx, and Ashy Starlings. Afternoon game drive with picnic lunch.",
+        "meals": ["Breakfast", "Lunch", "Dinner"],
+        "main_destination": "Tarangire National Park",
+        "cultural_experience": "Maasai village visit",
+        "wildlife": {
+          "Elephant": "Abundant",
+          "Hippo": "Common",
+          "Giraffe": "Common",
+          "Lion": "Common",
+          "Buffalo": "Common",
+          "Zebra": "Abundant",
+          "Wildebeest": "Abundant"
+        },
+        "accommodation_options": {
+          "camping": "Tarangire Public Campsite",
+          "lodge": "Tarangire Safari Lodge"
+        }
+      },
+      {
+        "day": 4,
+        "title": "Tarangire National Park – Moshi",
+        "description": "Morning choice of walking safari at the park boundary or morning game drive inside the park. Return to Moshi late afternoon.",
+        "meals": ["Breakfast", "Lunch"],
+        "optional_activities": ["Walking safari at park boundary", "Morning game drive"]
+      },
+      {
+        "day": 5,
+        "title": "Departure",
+        "description": "Transfer to Kilimanjaro International Airport for flight home."
+      }
+    ],
+    "included": [
+      "All park fees and emergency evacuation insurance",
+      "English-speaking guide",
+      "Unlimited mileage Toyota Land Cruiser 4x4 with pop-up roof, 6 window seats, power adapters and refrigerator",
+      "Meals as specified (special diets catered: vegetarian, vegan, gluten-free)",
+      "Camping equipment (dome tent, mattress and sleeping bag)",
+      "Drinking water, thermos with hot tea/coffee, 24/7 phone support",
+      "Birds and animal field guidebook",
+      "A pair of binoculars",
+      "Airport transfer",
+      "Government taxes"
+    ],
+    "excluded": [
+      "Personal items (cameras, visa, medical/travel insurance)",
+      "Alcoholic drinks",
+      "Pre/post accommodation (available on request)",
+      "Tips for guide and cook",
+      "International flights"
+    ],
+    "tipping_guide": {
+      "guide_per_day": 20,
+      "cook_per_day": 15,
+      "currency": "USD",
+      "note": "Divided by everyone in the vehicle"
+    },
+    "suggested_to_bring": [
+      "Extra binoculars",
+      "Camera",
+      "Sunglasses",
+      "Hat and sunscreen",
+      "Mosquito repellent",
+      "Warm clothes for early mornings at Ngorongoro Crater",
+      "Cool comfortable clothes for daytime"
+    ]
+  },
+  {
+    "id": "4-day-serengeti-ngorongoro",
+    "title": "Serengeti & Ngorongoro Crater",
+    "duration": "4 Days",
+    "tagline": "Great Wildebeest Migration Safari",
+    "description": "A classic Tanzania safari combining the Ngorongoro Crater with two full days in the Serengeti. Witness the great wildebeest migration — one of the most amazing wildlife spectacles on earth — alongside the diverse big game of the Ngorongoro Crater. Optional hot air balloon ride over the Serengeti.",
+    "highlights": [
+      "Two full days in the Serengeti",
+      "Great wildebeest migration of over one million animals",
+      "Full day game drive in Ngorongoro Crater",
+      "Optional visit to Olduvai Gorge",
+      "Optional hot air balloon ride over the Serengeti"
+    ],
+    "imageSrc": "/assets/img/serengeti-2.jpg",
+    "features": ["Great Migration", "Big Five", "Multi-Day Serengeti"],
+    "parks": ["Ngorongoro Crater", "Serengeti National Park"],
+    "itinerary": [
+      {
+        "day": 0,
+        "title": "Arrival",
+        "description": "Arrival at Kilimanjaro International Airport. Transfer to hotel in Moshi (approximately 45 minutes). Safari guide briefing.",
+        "accommodation": "Hotel in Moshi"
+      },
+      {
+        "day": 1,
+        "title": "Ngorongoro Crater",
+        "description": "Morning drive to Ngorongoro Conservation Area. Full day game drive on the crater floor. Search for rhinos, elephants, lions, buffaloes, zebras, impalas, and gerenuks. Birdlife at Lake Magadi includes flamingos, pelicans, and Egyptian geese. Picnic lunch at hippo pool picnic site. Late afternoon ascent to crater rim for dinner and overnight.",
+        "meals": ["Breakfast", "Lunch", "Dinner"],
+        "main_destination": "Ngorongoro Crater",
+        "crater_depth_m": 600,
+        "wildlife": {
+          "Elephant": "Abundant",
+          "Giraffe": "Common",
+          "Lion": "Common",
+          "Buffalo": "Common",
+          "Zebra": "Abundant",
+          "Wildebeest": "Abundant",
+          "Cheetah": "Common",
+          "Hippo": "Common",
+          "Hyena": "Common",
+          "Leopard": "Occasional",
+          "Black Rhino": "Rare",
+          "Wild Dog": "Rare"
+        },
+        "accommodation_options": {
+          "mid_range": "Ngorongoro Safari Lodge",
+          "luxury": "Ngorongoro Serena Safari Lodge"
+        }
+      },
+      {
+        "day": 2,
+        "title": "Serengeti National Park",
+        "description": "After breakfast, depart for the Serengeti — Tanzania's first gazetted national park. Optional stop at Olduvai Gorge. Home to the great migration and abundant resident wildlife including buffaloes, elephants, cheetahs, lions, baboons, zebras, and over 350 bird species. Full day game drive. Sunset views before dinner and overnight.",
+        "meals": ["Breakfast", "Lunch", "Dinner"],
+        "main_destination": "Serengeti National Park",
+        "optional_activities": ["Visit to Olduvai Gorge"],
+        "wildlife": {
+          "Elephant": "Abundant",
+          "Giraffe": "Common",
+          "Lion": "Common",
+          "Buffalo": "Common",
+          "Zebra": "Abundant",
+          "Wildebeest": "Abundant",
+          "Cheetah": "Common",
+          "Hippo": "Common",
+          "Hyena": "Common",
+          "Leopard": "Occasional",
+          "Black Rhino": "Rare",
+          "Wild Dog": "Rare"
+        },
+        "accommodation_options": {
+          "mid_range": "Serengeti Heritage Luxury Camp",
+          "luxury": "Kubu Kubu Tented Lodge"
+        }
+      },
+      {
+        "day": 3,
+        "title": "Serengeti National Park – Full Day",
+        "description": "Full day of game drives in the Serengeti plains. Option of early morning game drive then return to camp for breakfast and afternoon relaxation, or full day game drive with picnic lunch at a designated site. Sunset game drive in the plains.",
+        "meals": ["Breakfast", "Lunch", "Dinner"],
+        "optional_activities": ["Hot air balloon ride over the Serengeti"],
+        "accommodation_options": {
+          "mid_range": "Serengeti Heritage Luxury Camp",
+          "luxury": "Kubu Kubu Tented Lodge"
+        }
+      },
+      {
+        "day": 4,
+        "title": "Serengeti – Moshi",
+        "description": "Sunrise over the Serengeti plains. Depart and cross Ngorongoro Conservation Area with chances of spotting predators on morning hunts. Exit via Ngorongoro Gate toward Moshi.",
+        "meals": ["Breakfast", "Lunch"],
+        "optional_activities": ["One-hour hot air balloon ride over the Serengeti"]
+      },
+      {
+        "day": 5,
+        "title": "Departure",
+        "description": "Transfer to Kilimanjaro International Airport for flight home."
+      }
+    ],
+    "included": [
+      "All park fees and emergency evacuation insurance",
+      "English-speaking guide",
+      "Unlimited mileage Toyota Land Cruiser 4x4 with pop-up roof, 6 window seats, power adapters and refrigerator",
+      "Meals as specified (special diets catered: vegetarian, vegan, gluten-free)",
+      "Camping equipment (dome tent, mattress and sleeping bag)",
+      "Drinking water, thermos with hot tea/coffee, 24/7 phone support",
+      "Birds and animal field guidebook",
+      "A pair of binoculars",
+      "Airport transfer",
+      "Government taxes"
+    ],
+    "excluded": [
+      "Personal items (cameras, visa, medical/travel insurance)",
+      "Alcoholic drinks",
+      "Pre/post accommodation (available on request)",
+      "Tips for guide and cook",
+      "International flights",
+      "Optional activities such as hot air balloon rides"
+    ],
+    "tipping_guide": {
+      "guide_per_day": 20,
+      "cook_per_day": 15,
+      "currency": "USD",
+      "note": "Divided by everyone in the vehicle"
+    },
+    "suggested_to_bring": [
+      "Extra binoculars",
+      "Camera",
+      "Sunglasses",
+      "Hat and sunscreen",
+      "Mosquito repellent",
+      "Warm clothes for early mornings at Ngorongoro Crater",
+      "Cool comfortable clothes for daytime"
+    ]
+  },
+  {
+    "id": "4-day-tarangire-serengeti-ngorongoro",
+    "title": "Tarangire, Serengeti National Park & Ngorongoro Crater",
+    "duration": "4 Days",
+    "tagline": "Big Five Wildlife Safari",
+    "description": "An African classic safari introducing East Africa's greatest wildlife spectacle — the great migration — with two days in the Serengeti. Combined with a visit to Tarangire's legendary elephant herds and a full descent into the Ngorongoro Crater. A lifetime experience of big five wildlife across three world-class parks.",
+    "highlights": [
+      "Tanzania's largest elephant herds at Tarangire",
+      "Two days in the Serengeti for the great migration",
+      "Optional visit to Oldupai Gorge archaeological site",
+      "Ngorongoro Crater big five including endangered rhino",
+      "Optional hot air balloon ride over the Serengeti"
+    ],
+    "imageSrc": "/assets/img/tarangire-2.jpg",
+    "features": ["Big Five", "Great Migration", "Classic Safari"],
+    "parks": ["Tarangire National Park", "Serengeti National Park", "Ngorongoro Crater"],
+    "itinerary": [
+      {
+        "day": 0,
+        "title": "Arrival",
+        "description": "Arrival at Kilimanjaro International Airport. Transfer to hotel in Moshi (approximately 45 minutes). Safari guide briefing.",
+        "accommodation": "Hotel in Moshi"
+      },
+      {
+        "day": 1,
+        "title": "Tarangire National Park",
+        "description": "Morning pickup from hotel in Moshi/Arusha. Drive to Tarangire National Park. Giant baobab trees and large elephant herds — up to 300 elephants searching for underground streams in dry riverbeds. Migratory wildebeest, zebra, and buffalo at the shrinking lagoons. Afternoon game drive with picnic lunch.",
+        "meals": ["Breakfast", "Lunch", "Dinner"],
+        "main_destination": "Tarangire National Park",
+        "wildlife": {
+          "Elephant": "Abundant",
+          "Hippo": "Common",
+          "Giraffe": "Common",
+          "Lion": "Common",
+          "Buffalo": "Common",
+          "Zebra": "Abundant",
+          "Wildebeest": "Abundant"
+        },
+        "accommodation_options": {
+          "mid_range": "Marera Valley Lodge",
+          "luxury": "Ngorongoro Coffee Lodge"
+        }
+      },
+      {
+        "day": 2,
+        "title": "Serengeti National Park",
+        "description": "Drive to the Serengeti — home to the great migration of over one million wildebeest and zebra. Big five: elephant, lion, buffalo, leopard and rhino. Also cheetah, wild dog, jackal, hyena, and over 350 bird species. Full day game drive. Shower, dinner and overnight.",
+        "meals": ["Breakfast", "Lunch", "Dinner"],
+        "main_destination": "Serengeti National Park",
+        "wildlife": {
+          "Elephant": "Abundant",
+          "Giraffe": "Common",
+          "Lion": "Common",
+          "Buffalo": "Common",
+          "Zebra": "Abundant",
+          "Wildebeest": "Abundant",
+          "Cheetah": "Common",
+          "Hippo": "Common",
+          "Hyena": "Common",
+          "Leopard": "Occasional",
+          "Black Rhino": "Rare",
+          "Wild Dog": "Rare"
+        },
+        "accommodation_options": {
+          "mid_range": "Serengeti Heritage Luxury Camp",
+          "luxury": "Kubu Kubu Tented Lodge"
+        }
+      },
+      {
+        "day": 3,
+        "title": "Serengeti – Ngorongoro Highlands",
+        "description": "Early morning game drive in the Serengeti. After brunch, drive to Ngorongoro Crater. Optional stop at Oldupai Gorge — the most famous archaeological site in East Africa. Spend the night on the crater rim with views over the crater floor.",
+        "meals": ["Breakfast", "Lunch", "Dinner"],
+        "optional_activities": ["Visit to Oldupai Gorge", "One-hour hot air balloon ride over the Serengeti"],
+        "wildlife": {
+          "Elephant": "Abundant",
+          "Giraffe": "Common",
+          "Lion": "Common",
+          "Buffalo": "Common",
+          "Zebra": "Abundant",
+          "Wildebeest": "Abundant",
+          "Cheetah": "Common",
+          "Hippo": "Common",
+          "Hyena": "Common",
+          "Leopard": "Occasional",
+          "Black Rhino": "Rare",
+          "Wild Dog": "Rare"
+        },
+        "accommodation_options": {
+          "mid_range": "Ngorongoro Safari Lodge",
+          "luxury": "Ngorongoro Serena Lodge"
+        }
+      },
+      {
+        "day": 4,
+        "title": "Ngorongoro Crater – Moshi",
+        "description": "Early morning descent of the 600m crater walls. UNESCO World Heritage Site. High chance of spotting the endangered rhino and other big five. Game drive and lunch at the hippo pool picnic site. Late afternoon depart to Moshi.",
+        "meals": ["Breakfast", "Lunch"],
+        "main_destination": "Ngorongoro Crater",
+        "crater_depth_m": 600
+      },
+      {
+        "day": 5,
+        "title": "Departure",
+        "description": "Transfer to Kilimanjaro International Airport for flight home."
+      }
+    ],
+    "included": [
+      "All park fees and emergency evacuation insurance",
+      "English-speaking guide",
+      "Unlimited mileage Toyota Land Cruiser 4x4 with pop-up roof, 6 window seats, power adapters and refrigerator",
+      "Meals as specified (special diets catered: vegetarian, vegan, gluten-free)",
+      "Camping equipment (dome tent, mattress and sleeping bag)",
+      "Drinking water, thermos with hot tea/coffee, 24/7 phone support",
+      "Birds and animal field guidebook",
+      "A pair of binoculars",
+      "Airport transfer",
+      "Government taxes"
+    ],
+    "excluded": [
+      "Personal items (cameras, visa, medical/travel insurance)",
+      "Alcoholic drinks",
+      "Pre/post accommodation (available on request)",
+      "Tips for guide and cook",
+      "International flights",
+      "Optional activities such as hot air balloon rides"
+    ],
+    "tipping_guide": {
+      "guide_per_day": 20,
+      "cook_per_day": 15,
+      "currency": "USD",
+      "note": "Divided by everyone in the vehicle"
+    },
+    "suggested_to_bring": [
+      "Extra binoculars",
+      "Camera",
+      "Sunglasses",
+      "Hat and sunscreen",
+      "Mosquito repellent",
+      "Warm clothes for early mornings at Ngorongoro Crater",
+      "Cool comfortable clothes for daytime"
+    ]
+  },
+  {
+    "id": "5-day-lake-eyasi-serengeti-ngorongoro-tarangire",
+    "title": "Lake Eyasi, Serengeti, Ngorongoro Crater & Tarangire National Park",
+    "duration": "5 Days",
+    "tagline": "Historical, Cultural & Wildlife Safari",
+    "description": "A unique safari that goes off the beaten path, combining world-class game parks with authentic cultural encounters. Includes Tarangire's elephants, the Serengeti's great migration, Ngorongoro Crater, a Maasai village visit, and a rare cultural experience with the Hadzabe Bushmen tribe at Lake Eyasi.",
+    "highlights": [
+      "Hadzabe Bushmen cultural experience at Lake Eyasi",
+      "Great migration in the Serengeti",
+      "Ngorongoro Crater big five",
+      "Maasai village cultural encounter",
+      "Optional visit to Oldupai Gorge"
+    ],
+    "imageSrc": "/assets/img/eyasi-1.jpg",
+    "features": ["Cultural Experience", "Big Five", "Great Migration", "Off the Beaten Path"],
+    "parks": ["Tarangire National Park", "Serengeti National Park", "Ngorongoro Crater", "Lake Eyasi"],
+    "itinerary": [
+      {
+        "day": 0,
+        "title": "Arrival",
+        "description": "Arrival at Kilimanjaro International Airport. Transfer to hotel in Moshi (approximately 45 minutes). Safari guide briefing.",
+        "accommodation": "Hotel in Moshi"
+      },
+      {
+        "day": 1,
+        "title": "Tarangire National Park",
+        "description": "Morning pickup from hotel. Drive to Tarangire National Park. Giant baobab trees and large elephant herds — up to 300 elephants in dry riverbeds. Migratory wildebeest, zebra, and buffalo. Afternoon game drive with picnic lunch.",
+        "meals": ["Breakfast", "Lunch", "Dinner"],
+        "main_destination": "Tarangire National Park",
+        "wildlife": {
+          "Elephant": "Abundant",
+          "Hippo": "Common",
+          "Giraffe": "Common",
+          "Lion": "Common",
+          "Buffalo": "Common",
+          "Zebra": "Abundant",
+          "Wildebeest": "Abundant"
+        },
+        "accommodation_options": {
+          "mid_range": "Marera Valley Lodge",
+          "luxury": "Ngorongoro Coffee Lodge"
+        }
+      },
+      {
+        "day": 2,
+        "title": "Serengeti National Park",
+        "description": "Drive to the Serengeti. Great migration of over one million wildebeest and zebra. Big five and over 350 bird species. Full day game drive. Dinner and overnight.",
+        "meals": ["Breakfast", "Lunch", "Dinner"],
+        "main_destination": "Serengeti National Park",
+        "wildlife": {
+          "Elephant": "Abundant",
+          "Giraffe": "Common",
+          "Lion": "Common",
+          "Buffalo": "Common",
+          "Zebra": "Abundant",
+          "Wildebeest": "Abundant",
+          "Cheetah": "Common",
+          "Hippo": "Common",
+          "Hyena": "Common",
+          "Leopard": "Occasional",
+          "Black Rhino": "Rare",
+          "Wild Dog": "Rare"
+        },
+        "accommodation_options": {
+          "mid_range": "Serengeti Heritage Luxury Camp",
+          "luxury": "Kubu Kubu Tented Lodge"
+        }
+      },
+      {
+        "day": 3,
+        "title": "Serengeti – Ngorongoro Highlands",
+        "description": "Early morning game drive in the Serengeti. After brunch, drive toward Ngorongoro Crater. Optional stop at Oldupai Gorge — the most famous archaeological site in East Africa. Spend the night on the crater rim with views of the crater floor.",
+        "meals": ["Breakfast", "Lunch", "Dinner"],
+        "optional_activities": ["Visit to Oldupai Gorge", "One-hour hot air balloon ride over the Serengeti"],
+        "accommodation_options": {
+          "mid_range": "Ngorongoro Safari Lodge",
+          "luxury": "Ngorongoro Serena Lodge"
+        }
+      },
+      {
+        "day": 4,
+        "title": "Ngorongoro Crater & Maasai Village",
+        "description": "Early morning descent of the 600m crater walls. High chance of spotting endangered rhino and other big five. Afternoon visit to a Maasai village on the Ngorongoro Highlands. Learn about Maasai religious beliefs, culture, and lifestyle. Traditional dwellings, singing, dancing, and the famous Maasai warrior jumping. Opportunity to purchase Maasai crafts.",
+        "meals": ["Breakfast", "Lunch", "Dinner"],
+        "main_destination": "Ngorongoro Crater",
+        "cultural_experience": "Maasai village visit",
+        "crater_depth_m": 600,
+        "accommodation_options": {
+          "mid_range": "Marera Valley Lodge",
+          "luxury": "Ngorongoro Coffee Lodge"
+        }
+      },
+      {
+        "day": 5,
+        "title": "Lake Eyasi Bushman Cultural Tour – Moshi/Arusha",
+        "description": "After breakfast, visit the Hadzabe Bushmen tribe (or Datooga) at Lake Eyasi. Experience their traditional way of life, accompany them on a hunt using bows and arrows, and enjoy singing and dancing ceremonies. Late afternoon depart to Moshi.",
+        "meals": ["Breakfast", "Lunch"],
+        "cultural_experience": "Hadzabe Bushmen tribe visit at Lake Eyasi"
+      },
+      {
+        "day": 6,
+        "title": "Departure",
+        "description": "Transfer to Kilimanjaro International Airport for flight home."
+      }
+    ],
+    "included": [
+      "All park fees and emergency evacuation insurance",
+      "English-speaking guide",
+      "Unlimited mileage Toyota Land Cruiser 4x4 with pop-up roof, 6 window seats, power adapters and refrigerator",
+      "Meals as specified (special diets catered: vegetarian, vegan, gluten-free)",
+      "Camping equipment (dome tent, mattress and sleeping bag)",
+      "Drinking water",
+      "Birds and animal field guidebook",
+      "A pair of binoculars",
+      "Airport transfer",
+      "Government taxes"
+    ],
+    "excluded": [
+      "Personal items (cameras, visa, medical/travel insurance)",
+      "Alcoholic drinks",
+      "Pre/post accommodation (available on request)",
+      "Tips for guide and cook",
+      "International flights",
+      "Optional activities such as hot air balloon rides"
+    ],
+    "tipping_guide": {
+      "guide_per_day": 20,
+      "cook_per_day": 15,
+      "currency": "USD",
+      "note": "Divided by everyone in the vehicle"
+    },
+    "suggested_to_bring": [
+      "Extra binoculars",
+      "Camera",
+      "Sunglasses",
+      "Hat and sunscreen",
+      "Mosquito repellent",
+      "Warm clothes for early mornings at Ngorongoro Crater",
+      "Cool comfortable clothes for daytime"
+    ]
+  },
+  {
+    "id": "5-day-tarangire-serengeti-ngorongoro-lake-manyara",
+    "title": "Tarangire, Serengeti, Ngorongoro Crater & Lake Manyara National Park",
+    "duration": "5 Days",
+    "tagline": "Big Five Tanzania Safari",
+    "description": "A comprehensive Tanzania safari covering the country's four finest game parks. Combines Tarangire's legendary elephants, the Serengeti's great migration, the Ngorongoro Crater's big five, a Maasai cultural experience, and Lake Manyara's tree-climbing lions and birdlife.",
+    "highlights": [
+      "Four of Tanzania's premier game parks",
+      "Great migration in the Serengeti",
+      "Maasai village cultural experience",
+      "Ngorongoro Crater big five including rare black rhino",
+      "Tree-climbing lions and 400+ bird species at Lake Manyara"
+    ],
+    "imageSrc": "/assets/img/manyara-1.jpg",
+    "features": ["Big Five", "Great Migration", "Cultural Experience", "Bird Watching"],
+    "parks": ["Tarangire National Park", "Serengeti National Park", "Ngorongoro Crater", "Lake Manyara National Park"],
+    "itinerary": [
+      {
+        "day": 0,
+        "title": "Arrival",
+        "description": "Arrival at Kilimanjaro International Airport. Transfer to hotel in Moshi (approximately 45 minutes). Safari guide briefing.",
+        "accommodation": "Hotel in Moshi"
+      },
+      {
+        "day": 1,
+        "title": "Tarangire National Park",
+        "description": "Morning pickup from hotel in Moshi. Drive to Tarangire National Park. Giant baobab trees and large elephant herds — up to 300 elephants in dry riverbeds. Migratory wildebeest, zebra, and buffalo at the lagoons. Afternoon game drive with picnic lunch.",
+        "meals": ["Breakfast", "Lunch", "Dinner"],
+        "main_destination": "Tarangire National Park",
+        "wildlife": {
+          "Elephant": "Abundant",
+          "Hippo": "Common",
+          "Giraffe": "Common",
+          "Lion": "Common",
+          "Buffalo": "Common",
+          "Zebra": "Abundant",
+          "Wildebeest": "Abundant"
+        },
+        "accommodation_options": {
+          "mid_range": "Marera Valley Lodge",
+          "luxury": "Ngorongoro Coffee Lodge"
+        }
+      },
+      {
+        "day": 2,
+        "title": "Serengeti National Park",
+        "description": "Drive to the Serengeti. Great migration of over one million wildebeest, zebra, and gazelle. Big five plus cheetah, wild dog, jackal, hyena, and over 350 bird species. Full day game drive. Dinner and overnight.",
+        "meals": ["Breakfast", "Lunch", "Dinner"],
+        "main_destination": "Serengeti National Park",
+        "wildlife": {
+          "Elephant": "Abundant",
+          "Giraffe": "Common",
+          "Lion": "Common",
+          "Buffalo": "Common",
+          "Zebra": "Abundant",
+          "Wildebeest": "Abundant",
+          "Cheetah": "Common",
+          "Hippo": "Common",
+          "Hyena": "Common",
+          "Leopard": "Occasional",
+          "Black Rhino": "Rare",
+          "Wild Dog": "Rare"
+        },
+        "accommodation_options": {
+          "mid_range": "Serengeti Heritage Luxury Camp",
+          "luxury": "Kubu Kubu Tented Lodge"
+        }
+      },
+      {
+        "day": 3,
+        "title": "Serengeti – Ngorongoro Highlands",
+        "description": "Early morning game drive in the Serengeti at sunrise. After brunch, drive toward Ngorongoro Crater. Optional stop at Oldupai Gorge. Spend the night on the crater rim with views over the crater floor.",
+        "meals": ["Breakfast", "Lunch", "Dinner"],
+        "optional_activities": ["Visit to Oldupai Gorge", "One-hour hot air balloon ride over the Serengeti"],
+        "accommodation_options": {
+          "mid_range": "Ngorongoro Safari Lodge",
+          "luxury": "Ngorongoro Serena Lodge"
+        }
+      },
+      {
+        "day": 4,
+        "title": "Ngorongoro Crater & Maasai Village",
+        "description": "Early morning descent of the 600m crater walls. UNESCO World Heritage Site. High chance of spotting the endangered rhino and other big five. Afternoon visit to a Maasai village in the Ngorongoro Highlands. Learn about Maasai beliefs, culture, and lifestyle including traditional dwellings, singing, dancing, and famous jumping. Opportunity to buy Maasai crafts.",
+        "meals": ["Breakfast", "Lunch", "Dinner"],
+        "main_destination": "Ngorongoro Crater",
+        "cultural_experience": "Maasai village visit",
+        "crater_depth_m": 600,
+        "accommodation_options": {
+          "mid_range": "Marera Valley Lodge",
+          "luxury": "Ngorongoro Coffee Lodge"
+        }
+      },
+      {
+        "day": 5,
+        "title": "Lake Manyara National Park – Moshi",
+        "description": "Morning drive to Lake Manyara National Park in the Great Rift Valley. Famous for tree-climbing lions and its soda-ash lake. Forest habitat with elephants, giraffes, baboons, blue monkeys, and bushbuck. Over 400 bird species including pink flamingos. Game drive with picnic lunch. Late afternoon depart to Moshi.",
+        "meals": ["Breakfast", "Lunch"],
+        "main_destination": "Lake Manyara National Park",
+        "wildlife": {
+          "Elephant": "Abundant",
+          "Giraffe": "Common",
+          "Lion": "Common",
+          "Buffalo": "Common",
+          "Zebra": "Abundant",
+          "Wildebeest": "Abundant"
+        }
+      },
+      {
+        "day": 6,
+        "title": "Departure",
+        "description": "Transfer to Kilimanjaro International Airport for flight home."
+      }
+    ],
+    "included": [
+      "All park fees and emergency evacuation insurance",
+      "English-speaking guide",
+      "Unlimited mileage Toyota Land Cruiser 4x4 with pop-up roof, 6 window seats, power adapters and refrigerator",
+      "Meals as specified (special diets catered: vegetarian, vegan, gluten-free)",
+      "Camping equipment (dome tent, mattress and sleeping bag)",
+      "Drinking water, thermos with hot tea/coffee, 24/7 phone support",
+      "Birds and animal field guidebook",
+      "A pair of binoculars",
+      "Airport transfers",
+      "Government taxes"
+    ],
+    "excluded": [
+      "Personal items (cameras, visa, medical/travel insurance)",
+      "Alcoholic drinks",
+      "Pre/post accommodation (available on request)",
+      "Tips for guide and cook",
+      "International flights",
+      "Optional activities such as hot air balloon rides"
+    ],
+    "tipping_guide": {
+      "guide_per_day": 20,
+      "cook_per_day": 15,
+      "currency": "USD",
+      "note": "Divided by everyone in the vehicle"
+    },
+    "suggested_to_bring": [
+      "Extra binoculars",
+      "Camera",
+      "Sunglasses",
+      "Hat and sunscreen",
+      "Mosquito repellent",
+      "Warm clothes for early mornings at Ngorongoro Crater",
+      "Cool comfortable clothes for daytime"
+    ]
+  },
+  {
+    "id": "5-day-ngorongoro-empakai-acacia-lake-natron",
+    "title": "Ngorongoro Crater, Empakai Crater, Acacia Camp & Lake Natron",
+    "duration": "5 Days",
+    "tagline": "Ngorongoro Highlands to Lake Natron Trekking",
+    "description": "A unique trekking and game drive safari through the diverse volcanic landscapes of the Ngorongoro Highlands. From the world-famous Ngorongoro Crater to the flamingo-filled Empakai Crater, through Maasai villages and acacia forests, descending into the dramatic Great Rift Valley to reach the surreal shores of Lake Natron. Gets you closer to nature than any standard safari.",
+    "highlights": [
+      "Ngorongoro Crater game drive — UNESCO World Heritage Site",
+      "Walk into Empakai Crater to flamingo-filled Lake Empakai",
+      "Trek through Maasai villages and volcanic landscapes",
+      "Views of Oldonyo Lengai active volcano",
+      "Lake Natron and Rift Valley waterfalls",
+      "Donkey-supported multi-day trek"
+    ],
+    "imageSrc": "/assets/img/tarangire-3.jpg",
+    "features": ["Trekking", "Off the Beaten Path", "Volcanic Landscapes", "Cultural Experience"],
+    "parks": ["Ngorongoro Crater", "Empakai Crater", "Lake Natron"],
+    "itinerary": [
+      {
+        "day": 0,
+        "title": "Arrival",
+        "description": "Arrival at Kilimanjaro International Airport. Transfer to hotel in Moshi (approximately 45 minutes). Safari guide briefing.",
+        "accommodation": "Hotel in Moshi"
+      },
+      {
+        "day": 1,
+        "title": "Ngorongoro Crater",
+        "description": "Morning pickup and drive to the Ngorongoro Highlands. Descend 600m to the crater floor — one of Africa's seven natural wonders and a UNESCO World Heritage Site. Game drive with high chance of seeing the endangered rhino and other big five. Lunch at the hippo pool picnic site. Late afternoon ascent to crater rim for dinner and overnight.",
+        "meals": ["Lunch", "Dinner"],
+        "main_destination": "Ngorongoro Crater",
+        "crater_depth_m": 600,
+        "wildlife": {
+          "Elephant": "Abundant",
+          "Giraffe": "Common",
+          "Lion": "Common",
+          "Buffalo": "Common",
+          "Zebra": "Abundant",
+          "Wildebeest": "Abundant",
+          "Cheetah": "Common",
+          "Hippo": "Common",
+          "Hyena": "Common",
+          "Leopard": "Occasional",
+          "Black Rhino": "Rare",
+          "Wild Dog": "Rare"
+        },
+        "accommodation": "Simba Campsite (crater rim)"
+      },
+      {
+        "day": 2,
+        "title": "Ngorongoro Highlands – Empakai Crater",
+        "description": "Drive 2–3 hours to Empakai Crater. Maasai guide meets the group with donkeys. Walk into the crater and descend to Lake Empakai — an alkaline soda lake and important flamingo habitat, with flamingos present throughout the year. Return to camp for campfire and dinner. During the night, flamingos can often be heard flying to their breeding nests at Lake Manyara and Lake Natron.",
+        "meals": ["Breakfast", "Lunch", "Dinner"],
+        "activity_type": "Walking / Trekking",
+        "accommodation": "Empakai Crater rim campsite"
+      },
+      {
+        "day": 3,
+        "title": "Empakai Crater – Acacia Camp",
+        "description": "After breakfast, load the donkeys and continue the trek to the Maasai village of Naiyobi. Oldonyo Lengai active volcano visible in the distance. After lunch in Naiyobi, trek leaves the Ngorongoro Conservation Area into drier, warmer landscape. Camp set up in an acacia forest. Approximately 5–6 hours of walking with donkey support.",
+        "meals": ["Breakfast", "Lunch", "Dinner"],
+        "activity_type": "Trekking",
+        "trekking_hours": "5-6",
+        "accommodation": "Acacia Campsite"
+      },
+      {
+        "day": 4,
+        "title": "Acacia Camp – Lake Natron",
+        "description": "Final stage of the trek, mostly downhill. Highlights include views of Oldonyo Lengai, Lake Natron, and the Rift Valley. Rugged countryside covered in grey volcanic ash from the 2007 eruption. Trek descends into the hot and dry Rift Valley. Approximately 3 hours of walking. Afternoon walk to the lake and visit to the waterfalls.",
+        "meals": ["Breakfast", "Lunch", "Dinner"],
+        "activity_type": "Trekking",
+        "trekking_hours": "3",
+        "accommodation": "Acacia Campsite near Lake Natron"
+      },
+      {
+        "day": 5,
+        "title": "Lake Natron – Moshi",
+        "description": "After breakfast, drive back to Moshi passing through Mto Wa Mbu — a market town famous for comprising over 120 Tanzanian tribes, offering a cultural experience and opportunity to purchase Maasai crafts. Late afternoon arrival in Moshi.",
+        "meals": ["Breakfast", "Lunch"],
+        "cultural_note": "Mto Wa Mbu town with 120+ Tanzanian tribes, craft market"
+      },
+      {
+        "day": 6,
+        "title": "Departure",
+        "description": "Transfer to Kilimanjaro International Airport for flight home."
+      }
+    ],
+    "included": [
+      "All park fees and emergency evacuation insurance",
+      "English-speaking guide",
+      "Unlimited mileage Toyota Land Cruiser 4x4 with pop-up roof, 6 window seats, power adapters and refrigerator",
+      "Meals as specified (special diets catered: vegetarian, vegan, gluten-free)",
+      "Camping equipment (dome tent, mattress and sleeping bag)",
+      "Drinking water, thermos with hot tea/coffee, 24/7 phone support",
+      "Birds and animal field guidebook",
+      "A pair of binoculars",
+      "Airport transfers",
+      "Government taxes"
+    ],
+    "excluded": [
+      "Personal items (cameras, visa, medical/travel insurance)",
+      "Alcoholic drinks",
+      "Pre/post accommodation (available on request)",
+      "Tips for guide and cook",
+      "International flights"
+    ],
+    "tipping_guide": {
+      "guide_per_day": 20,
+      "cook_per_day": 15,
+      "currency": "USD",
+      "note": "Divided by everyone in the vehicle"
+    },
+    "suggested_to_bring": [
+      "Extra binoculars",
+      "Camera",
+      "Sunglasses",
+      "Hat and sunscreen",
+      "Mosquito repellent",
+      "Warm clothes for early mornings at Ngorongoro Crater",
+      "Cool comfortable clothes for daytime"
+    ]
+  },
+  {
+    "id": "6-day-lake-manyara-serengeti-ngorongoro-tarangire",
+    "title": "Lake Manyara, Serengeti, Ngorongoro Crater & Tarangire National Park",
+    "duration": "6 Days",
+    "tagline": "The Marvelous Tanzania Safari",
+    "description": "The most comprehensive Tanzania safari itinerary, covering all four of the country's premier game parks with three full days in the Serengeti. Includes Tarangire's elephants, three Serengeti game drives, the Ngorongoro Crater, a Maasai cultural experience, and Lake Manyara's famous tree-climbing lions and birdlife.",
+    "highlights": [
+      "Three days in the Serengeti for the great migration",
+      "Full day Ngorongoro Crater game drive",
+      "Tarangire National Park with up to 300 elephants",
+      "Maasai village cultural experience",
+      "Tree-climbing lions and 400+ bird species at Lake Manyara",
+      "Optional hot air balloon ride over the Serengeti"
+    ],
+    "imageSrc": "/assets/img/manyara-1.jpg",
+    "features": ["Big Five", "Great Migration", "Cultural Experience", "Most Comprehensive"],
+    "parks": ["Tarangire National Park", "Serengeti National Park", "Ngorongoro Crater", "Lake Manyara National Park"],
+    "itinerary": [
+      {
+        "day": 0,
+        "title": "Arrival",
+        "description": "Arrival at Kilimanjaro International Airport. Transfer to hotel in Moshi (approximately 45 minutes). Safari guide briefing.",
+        "accommodation": "Hotel in Moshi"
+      },
+      {
+        "day": 1,
+        "title": "Tarangire National Park",
+        "description": "Morning pickup from hotel. Drive to Tarangire National Park. Giant baobab trees and large elephant herds — up to 300 elephants in dry riverbeds. Migratory wildebeest, zebra, and buffalo at the shrinking lagoons. Afternoon game drive with picnic lunch.",
+        "meals": ["Breakfast", "Lunch", "Dinner"],
+        "main_destination": "Tarangire National Park",
+        "wildlife": {
+          "Elephant": "Abundant",
+          "Hippo": "Common",
+          "Giraffe": "Common",
+          "Lion": "Common",
+          "Buffalo": "Common",
+          "Zebra": "Abundant",
+          "Wildebeest": "Abundant"
+        },
+        "accommodation_options": {
+          "mid_range": "Marera Valley Lodge",
+          "luxury": "Ngorongoro Coffee Lodge"
+        }
+      },
+      {
+        "day": 2,
+        "title": "Serengeti National Park",
+        "description": "Drive to the Serengeti. Great migration of over one million wildebeest, zebra, and gazelle. Big five plus cheetah, wild dog, jackal, hyena, and over 350 bird species. Full day game drive. Shower, dinner, and overnight.",
+        "meals": ["Breakfast", "Lunch", "Dinner"],
+        "main_destination": "Serengeti National Park",
+        "wildlife": {
+          "Elephant": "Abundant",
+          "Giraffe": "Common",
+          "Lion": "Common",
+          "Buffalo": "Common",
+          "Zebra": "Abundant",
+          "Wildebeest": "Abundant",
+          "Cheetah": "Common",
+          "Hippo": "Common",
+          "Hyena": "Common",
+          "Leopard": "Occasional",
+          "Black Rhino": "Rare",
+          "Wild Dog": "Rare"
+        },
+        "accommodation_options": {
+          "mid_range": "Serengeti Heritage Luxury Camp",
+          "luxury": "Kubu Kubu Tented Lodge"
+        }
+      },
+      {
+        "day": 3,
+        "title": "Serengeti National Park – Full Day",
+        "description": "Awake to a bright orange sunrise over the Serengeti plains. Full day in the Serengeti plains with game drives.",
+        "meals": ["Breakfast", "Lunch", "Dinner"],
+        "optional_activities": ["One-hour hot air balloon ride over the Serengeti"],
+        "accommodation_options": {
+          "mid_range": "Serengeti Heritage Luxury Camp",
+          "luxury": "Kubu Kubu Tented Lodge"
+        }
+      },
+      {
+        "day": 4,
+        "title": "Serengeti – Ngorongoro Highlands",
+        "description": "Early morning game drive in the Serengeti. After brunch, drive toward Ngorongoro Crater. Optional stop at Oldupai Gorge — the most famous archaeological site in East Africa, home of mankind's earliest ancestors. Spend the night on the crater rim with panoramic views over the crater floor.",
+        "meals": ["Breakfast", "Lunch", "Dinner"],
+        "optional_activities": ["Visit to Oldupai Gorge", "One-hour hot air balloon ride over the Serengeti"],
+        "wildlife": {
+          "Elephant": "Abundant",
+          "Giraffe": "Common",
+          "Lion": "Common",
+          "Buffalo": "Common",
+          "Zebra": "Abundant",
+          "Wildebeest": "Abundant",
+          "Cheetah": "Common",
+          "Hippo": "Common",
+          "Hyena": "Common",
+          "Leopard": "Occasional",
+          "Black Rhino": "Rare",
+          "Wild Dog": "Rare"
+        },
+        "accommodation_options": {
+          "mid_range": "Ngorongoro Safari Lodge",
+          "luxury": "Ngorongoro Serena Lodge"
+        }
+      },
+      {
+        "day": 5,
+        "title": "Ngorongoro Crater & Maasai Village",
+        "description": "Early morning descent of the 600m crater walls — UNESCO World Heritage Site. High chance of spotting the endangered rhino and other big five. Afternoon visit to a Maasai village on the Ngorongoro Highlands. Learn about Maasai beliefs, culture, and lifestyle. Traditional dwellings, singing, dancing, and famous jumping. Opportunity to purchase Maasai crafts.",
+        "meals": ["Breakfast", "Lunch", "Dinner"],
+        "main_destination": "Ngorongoro Crater",
+        "cultural_experience": "Maasai village visit",
+        "crater_depth_m": 600,
+        "accommodation_options": {
+          "mid_range": "Marera Valley Lodge",
+          "luxury": "Ngorongoro Coffee Lodge"
+        }
+      },
+      {
+        "day": 6,
+        "title": "Lake Manyara National Park – Moshi",
+        "description": "Morning drive to Lake Manyara National Park in the Great Rift Valley. Welcomed by the Rift Valley Escarpment and baboons at the entrance. Famous for tree-climbing lions and its soda-ash lake. Forest habitat with elephants, giraffes, baboons, blue monkeys, and bushbuck. Over 400 bird species including pink flamingos. Picnic lunch. Late afternoon depart to Moshi.",
+        "meals": ["Breakfast", "Lunch"],
+        "main_destination": "Lake Manyara National Park",
+        "wildlife": {
+          "Elephant": "Abundant",
+          "Giraffe": "Common",
+          "Lion": "Common",
+          "Buffalo": "Common",
+          "Zebra": "Abundant",
+          "Wildebeest": "Abundant"
+        }
+      },
+      {
+        "day": 7,
+        "title": "Departure",
+        "description": "Transfer to Kilimanjaro International Airport for flight home."
+      }
+    ],
+    "included": [
+      "All park fees and emergency evacuation insurance",
+      "English-speaking guide",
+      "Unlimited mileage Toyota Land Cruiser 4x4 with pop-up roof, 6 window seats, power adapters and refrigerator",
+      "Meals as specified (special diets catered: vegetarian, vegan, gluten-free)",
+      "Camping equipment (dome tent, mattress and sleeping bag)",
+      "Drinking water, thermos with hot tea/coffee, 24/7 phone support",
+      "Birds and animal field guidebook",
+      "A pair of binoculars",
+      "Airport transfer",
+      "Government taxes"
+    ],
+    "excluded": [
+      "Personal items (cameras, visa, medical/travel insurance)",
+      "Alcoholic drinks",
+      "Pre/post accommodation (available on request)",
+      "Tips for guide and cook",
+      "International flights",
+      "Optional activities such as hot air balloon rides"
+    ],
+    "tipping_guide": {
+      "guide_per_day": 20,
+      "cook_per_day": 15,
+      "currency": "USD",
+      "note": "Divided by everyone in the vehicle"
+    },
+    "suggested_to_bring": [
+      "Extra binoculars",
+      "Camera",
+      "Sunglasses",
+      "Hat and sunscreen",
+      "Mosquito repellent",
+      "Warm clothes for early mornings at Ngorongoro Crater",
+      "Cool comfortable clothes for daytime"
+    ]
+  }
+]

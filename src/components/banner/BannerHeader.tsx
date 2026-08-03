@@ -1,31 +1,30 @@
 import { useRef, useState } from "react";
 import { HiMenuAlt3, HiX } from "react-icons/hi";
 import { motion, AnimatePresence } from "motion/react";
-import { Link } from "react-router";
+import { Link, useLocation } from "react-router";
 import logo from "../../assets/logo.png";
 import NavDropdown from "../nav/NavDropdown";
 import {
   TREKKING_DATA,
-  MOUNT_KILI_DATA,
-  DESTINATIONS_DATA,
 } from "../nav/navData";
 
 const BannerHeader = () => {
   const [isOpen, setIsOpen] = useState(false);
   const [activeDropdown, setActiveDropdown] = useState<string | null>(null);
   const timeoutRef = useRef<any>(null);
+  const location = useLocation();
+
   const navItems = [
-    { id: "home", name: "Home", active: true },
-    { id: "safaris", name: "Safaris", active: false },
+    { id: "home", name: "Home", path: "/" },
+    { id: "safaris", name: "Safaris", path: "/safaris" },
     {
       id: "trekking",
       name: "Mount Trekking",
-      active: false,
       hasDropdown: true,
       data: TREKKING_DATA,
+      path: "/routes",
     },
-
-    { id: "zanzibar", name: "Zanzibar", active: false },
+    { id: "zanzibar", name: "Zanzibar", path: "/zanzibar" },
   ];
 
   const handleMouseEnter = (id: string) => {
@@ -60,32 +59,43 @@ const BannerHeader = () => {
           onMouseLeave={handleMouseLeave}
         >
           <div className="flex items-center gap-8 mr-10">
-            {navItems.map((item) => (
-              <div
-                key={item.id}
-                className="relative"
-                onMouseEnter={() => {
-                  if (item.hasDropdown) {
-                    handleMouseEnter(item.id);
-                  } else {
-                    if (timeoutRef.current) clearTimeout(timeoutRef.current);
-                    setActiveDropdown(null);
-                  }
-                }}
-              >
-                <Link
-                  to={item.id === "home" ? "/" : `/${item.id}`}
-                  className={`text-sm font-medium transition-colors py-2 flex items-center gap-1 cursor-pointer ${
-                    activeDropdown === item.id || item.active
-                      ? "text-primary"
-                      : "text-muted-grey hover:text-primary"
-                  }`}
+            {navItems.map((item) => {
+              const isActive =
+                item.path === "/"
+                  ? location.pathname === "/"
+                  : item.path === "/safaris"
+                  ? location.pathname.startsWith("/safari")
+                  : item.path
+                  ? location.pathname.startsWith(item.path)
+                  : false;
+
+              return (
+                <div
+                  key={item.id}
+                  className="relative"
+                  onMouseEnter={() => {
+                    if (item.hasDropdown) {
+                      handleMouseEnter(item.id);
+                    } else {
+                      if (timeoutRef.current) clearTimeout(timeoutRef.current);
+                      setActiveDropdown(null);
+                    }
+                  }}
                 >
-                  {item.name}
-                  {item.hasDropdown && <span className="text-[10px]">▼</span>}
-                </Link>
-              </div>
-            ))}
+                  <Link
+                    to={item.path}
+                    className={`text-sm font-medium transition-colors py-2 flex items-center gap-1 cursor-pointer ${
+                      activeDropdown === item.id || isActive
+                        ? "text-primary font-bold"
+                        : "text-muted-grey hover:text-primary"
+                    }`}
+                  >
+                    {item.name}
+                    {item.hasDropdown && <span className="text-[10px]">▼</span>}
+                  </Link>
+                </div>
+              );
+            })}
           </div>
 
           <div
@@ -136,21 +146,32 @@ const BannerHeader = () => {
               transition={{ duration: 0.3, ease: "easeInOut" }}
               className="absolute top-full left-0 right-0 bg-white shadow-lg flex flex-col items-center py-6 gap-6 md:hidden overflow-hidden"
             >
-              {navItems.map((link) => (
-                <Link
-                  key={link.name}
-                  to={link.id === "home" ? "/" : `/${link.id}`}
-                  onClick={() => setIsOpen(false)}
-                  className={`text-sm font-medium flex items-center gap-1 transition-colors ${
-                    link.active
-                      ? "text-primary"
-                      : "text-muted-grey hover:text-primary"
-                  }`}
-                >
-                  {link.name}
-                  {link.hasDropdown && <span className="text-[10px]">▼</span>}
-                </Link>
-              ))}
+              {navItems.map((link) => {
+                const isActive =
+                  link.path === "/"
+                    ? location.pathname === "/"
+                    : link.path === "/safaris"
+                    ? location.pathname.startsWith("/safari")
+                    : link.path
+                    ? location.pathname.startsWith(link.path)
+                    : false;
+
+                return (
+                  <Link
+                    key={link.name}
+                    to={link.path}
+                    onClick={() => setIsOpen(false)}
+                    className={`text-sm font-medium flex items-center gap-1 transition-colors ${
+                      isActive
+                        ? "text-primary font-bold"
+                        : "text-muted-grey hover:text-primary"
+                    }`}
+                  >
+                    {link.name}
+                    {link.hasDropdown && <span className="text-[10px]">▼</span>}
+                  </Link>
+                );
+              })}
               <button className="bg-transparent border la-muted-grey text-muted-grey px-5 py-2 cursor-pointer rounded text-sm hover:bg-muted-grey hover:text-white transition-all">
                 Contact Us
               </button>

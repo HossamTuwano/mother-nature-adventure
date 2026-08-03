@@ -6,7 +6,18 @@ import Footer from "../../../components/footer/Footer";
 import kilimanjaroRoutes from "../../../../kilimanjaro-routes.json";
 
 // Icons
-import { FaArrowLeft, FaClock, FaMountain, FaUtensils, FaUserShield, FaCampground, FaDollarSign, FaInfoCircle, FaStar, FaUsers, FaCheckCircle } from "react-icons/fa";
+import {
+  FaArrowLeft,
+  FaClock,
+  FaMountain,
+  FaUtensils,
+  FaUserShield,
+  FaCampground,
+  FaInfoCircle,
+  FaStar,
+  FaUsers,
+  FaCheckCircle,
+} from "react-icons/fa";
 import { IoWalkSharp } from "react-icons/io5";
 import { MdOutlineSecurity } from "react-icons/md";
 
@@ -88,7 +99,9 @@ interface RouteDetail {
 const KilimanjaroRouteDetailPage: React.FC = () => {
   const { id } = useParams<{ id: string }>();
   const navigate = useNavigate();
-  const [activeTab, setActiveTab] = useState<"overview" | "itinerary" | "pricing" | "prep">("overview");
+  const [activeTab, setActiveTab] = useState<
+    "overview" | "itinerary" | "pricing" | "prep"
+  >("overview");
   const [activeDay, setActiveDay] = useState<number>(0);
 
   // Scroll to top on page load
@@ -102,8 +115,12 @@ const KilimanjaroRouteDetailPage: React.FC = () => {
       <div className="min-h-screen flex flex-col bg-gray-50">
         <Navbar />
         <main className="grow flex flex-col items-center justify-center py-20 px-6 font-body">
-          <h2 className="text-3xl font-black text-deep-charcoal mb-4">Route Not Found</h2>
-          <p className="text-muted-grey mb-8">The requested Kilimanjaro route could not be found.</p>
+          <h2 className="text-3xl font-black text-deep-charcoal mb-4">
+            Route Not Found
+          </h2>
+          <p className="text-muted-grey mb-8">
+            The requested Kilimanjaro route could not be found.
+          </p>
           <button
             onClick={() => navigate("/routes")}
             className="px-6 py-3 bg-primary text-white font-bold rounded-xl flex items-center gap-2 hover:bg-primary-dark transition shadow-md cursor-pointer"
@@ -120,25 +137,27 @@ const KilimanjaroRouteDetailPage: React.FC = () => {
   const route = routeDataRaw as unknown as RouteDetail;
 
   // Resolve Image
-  const resolvedImageSrc = route.imageSrc ? `${CDN_URL}/src${route.imageSrc}` : `${CDN_URL}/src/assets/img/machame.jpg`;
+  const resolvedImageSrc = route.imageSrc
+    ? `${CDN_URL}/src${route.imageSrc}`
+    : `${CDN_URL}/src/assets/img/machame.jpg`;
 
   // Estimate a success rate based on duration
   const successRate = route.duration.includes("9")
     ? "95%"
     : route.duration.includes("8")
-    ? "90%"
-    : route.duration.includes("7")
-    ? "85%"
-    : route.duration.includes("6")
-    ? "75%"
-    : "60%";
+      ? "90%"
+      : route.duration.includes("7")
+        ? "85%"
+        : route.duration.includes("6")
+          ? "75%"
+          : "60%";
 
   return (
     <div className="min-h-screen w-full flex flex-col bg-gray-50 font-body">
       <Navbar />
 
       {/* Header Back Button Row */}
-      <div className="pt-24 pb-4 px-6 md:px-12 max-w-7xl mx-auto w-full">
+      <div className="pt-20 sm:pt-24 pb-4 px-4 sm:px-6 lg:px-12 max-w-7xl mx-auto w-full">
         <button
           onClick={() => navigate("/routes")}
           className="flex items-center gap-2 text-sm font-bold text-gray-600 hover:text-primary transition group cursor-pointer"
@@ -149,8 +168,8 @@ const KilimanjaroRouteDetailPage: React.FC = () => {
       </div>
 
       {/* Hero Banner Section */}
-      <section className="px-6 md:px-12 max-w-7xl mx-auto w-full mb-12">
-        <div className="relative rounded-3xl overflow-hidden shadow-2xl h-[400px] md:h-[500px]">
+      <section className="px-4 sm:px-6 lg:px-12 max-w-7xl mx-auto w-full mb-8 sm:mb-12">
+        <div className="relative rounded-3xl overflow-hidden shadow-2xl h-[300px] sm:h-[400px] md:h-[500px]">
           {/* Background Image */}
           <img
             src={resolvedImageSrc}
@@ -159,51 +178,44 @@ const KilimanjaroRouteDetailPage: React.FC = () => {
           />
           {/* Dark Overlay */}
           <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/40 to-transparent" />
-          
+
           {/* Hero Content */}
-          <div className="absolute bottom-0 left-0 p-6 md:p-12 w-full flex flex-col md:flex-row md:items-end justify-between gap-6">
+          <div className="absolute bottom-0 left-0 p-4 sm:p-6 md:p-12 w-full flex flex-col md:flex-row md:items-end justify-between gap-6">
             <div className="max-w-3xl">
               {/* Badges */}
-              <div className="flex flex-wrap gap-2.5 mb-4">
-                <span className="bg-primary text-white text-xs font-black uppercase tracking-widest px-3 py-1 rounded-full border border-primary/20">
+              <div className="flex flex-wrap gap-2.5 mb-3 sm:mb-4">
+                <span className="bg-primary text-white text-[10px] sm:text-xs font-black uppercase tracking-widest px-3 py-1 rounded-full border border-primary/20">
                   {route.duration}
                 </span>
-                <span className={`text-white text-xs font-black uppercase tracking-widest px-3 py-1 rounded-full border ${
-                  route.difficulty === "Medium"
-                    ? "bg-emerald-600 border-emerald-500"
-                    : route.difficulty === "Hard"
-                    ? "bg-amber-600 border-amber-500"
-                    : "bg-rose-600 border-rose-500"
-                }`}>
+                <span
+                  className={`text-white text-[10px] sm:text-xs font-black uppercase tracking-widest px-3 py-1 rounded-full border ${
+                    route.difficulty === "Medium"
+                      ? "bg-emerald-600 border-emerald-500"
+                      : route.difficulty === "Hard"
+                        ? "bg-amber-600 border-amber-500"
+                        : "bg-rose-600 border-rose-500"
+                  }`}
+                >
                   {route.difficulty} Difficulty
                 </span>
-                <span className="bg-white/20 backdrop-blur-md text-white text-xs font-black uppercase tracking-widest px-3 py-1 rounded-full">
+                <span className="bg-white/20 backdrop-blur-md text-white text-[10px] sm:text-xs font-black uppercase tracking-widest px-3 py-1 rounded-full">
                   Success Rate: {successRate}
                 </span>
               </div>
-              <h1 className="text-4xl md:text-6xl font-black text-white leading-tight tracking-tight">
+              <h1 className="text-2xl sm:text-4xl md:text-6xl font-black text-white leading-tight tracking-tight">
                 {route.title}
               </h1>
-              <p className="text-gray-200/90 text-sm md:text-base mt-4 font-medium leading-relaxed max-w-2xl">
+              <p className="text-gray-200/90 text-xs sm:text-sm md:text-base mt-2 sm:mt-4 font-medium leading-relaxed max-w-2xl line-clamp-3 sm:line-clamp-none">
                 {route.description}
               </p>
             </div>
-            {/* Quick Pricing widget */}
-            {/* {route.pricing?.["2_3_people"] && (
-              <div className="bg-white/10 backdrop-blur-md border border-white/20 p-5 rounded-2xl text-white shadow-lg flex flex-col items-center justify-center min-w-[180px]">
-                <span className="text-xs font-bold text-gray-300 uppercase tracking-wider">Starting From</span>
-                <span className="text-3xl font-black mt-1">${route.pricing["2_3_people"]}</span>
-                <span className="text-[10px] text-gray-300 font-semibold mt-1">per person (group price)</span>
-              </div>
-            )} */}
           </div>
         </div>
       </section>
 
       {/* Main Details Grid */}
-      <section className="px-6 md:px-12 max-w-7xl mx-auto w-full pb-20">
+      <section className="px-4 sm:px-6 lg:px-12 max-w-7xl mx-auto w-full pb-16 sm:pb-20">
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
-          
           {/* Left Columns (Tabs & Tabs Content) */}
           <div className="lg:col-span-2 flex flex-col">
             {/* Tab Controls */}
@@ -230,15 +242,23 @@ const KilimanjaroRouteDetailPage: React.FC = () => {
 
             {/* Tab Panels */}
             <div className="bg-white rounded-3xl p-6 md:p-8 shadow-md border border-gray-100">
-              
               {/* PANEL 1: OVERVIEW */}
               {activeTab === "overview" && (
-                <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} className="space-y-8">
+                <motion.div
+                  initial={{ opacity: 0 }}
+                  animate={{ opacity: 1 }}
+                  className="space-y-8"
+                >
                   <div>
-                    <h3 className="text-2xl font-black text-deep-charcoal mb-4">Route Highlights</h3>
+                    <h3 className="text-2xl font-black text-deep-charcoal mb-4">
+                      Route Highlights
+                    </h3>
                     <ul className="grid grid-cols-1 md:grid-cols-2 gap-4">
                       {route.highlights.map((highlight, index) => (
-                        <li key={index} className="flex items-start gap-3 bg-gray-50 p-4 rounded-2xl border border-gray-200/50">
+                        <li
+                          key={index}
+                          className="flex items-start gap-3 bg-gray-50 p-4 rounded-2xl border border-gray-200/50"
+                        >
                           <span className="w-6 h-6 rounded-full bg-primary/10 text-primary flex items-center justify-center shrink-0 mt-0.5">
                             <FaCheckCircle size={14} />
                           </span>
@@ -251,29 +271,50 @@ const KilimanjaroRouteDetailPage: React.FC = () => {
                   </div>
 
                   <div>
-                    <h3 className="text-2xl font-black text-deep-charcoal mb-4">Route Characteristics</h3>
+                    <h3 className="text-2xl font-black text-deep-charcoal mb-4">
+                      Route Characteristics
+                    </h3>
                     <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
                       <div className="p-4 bg-gray-50 border border-gray-150 rounded-2xl flex flex-col items-center justify-center text-center">
                         <FaStar className="text-amber-500 mb-2" size={20} />
-                        <span className="text-xs font-bold text-gray-400 uppercase">Scenery</span>
-                        <span className="text-sm font-extrabold text-deep-charcoal mt-1">{route.scenery}</span>
+                        <span className="text-xs font-bold text-gray-400 uppercase">
+                          Scenery
+                        </span>
+                        <span className="text-sm font-extrabold text-deep-charcoal mt-1">
+                          {route.scenery}
+                        </span>
                       </div>
                       <div className="p-4 bg-gray-50 border border-gray-150 rounded-2xl flex flex-col items-center justify-center text-center">
                         <FaUsers className="text-primary mb-2" size={20} />
-                        <span className="text-xs font-bold text-gray-400 uppercase">Traffic</span>
-                        <span className="text-sm font-extrabold text-deep-charcoal mt-1">{route.traffic}</span>
+                        <span className="text-xs font-bold text-gray-400 uppercase">
+                          Traffic
+                        </span>
+                        <span className="text-sm font-extrabold text-deep-charcoal mt-1">
+                          {route.traffic}
+                        </span>
                       </div>
                       <div className="p-4 bg-gray-50 border border-gray-150 rounded-2xl flex flex-col items-center justify-center text-center">
-                        <FaCampground className="text-secondary mb-2" size={20} />
-                        <span className="text-xs font-bold text-gray-400 uppercase">Lodging</span>
+                        <FaCampground
+                          className="text-secondary mb-2"
+                          size={20}
+                        />
+                        <span className="text-xs font-bold text-gray-400 uppercase">
+                          Lodging
+                        </span>
                         <span className="text-sm font-extrabold text-deep-charcoal mt-1">
-                          {route.id.includes("marangu") ? "Wooden Huts" : "Mobile Camping"}
+                          {route.id.includes("marangu")
+                            ? "Wooden Huts"
+                            : "Mobile Camping"}
                         </span>
                       </div>
                       <div className="p-4 bg-gray-50 border border-gray-150 rounded-2xl flex flex-col items-center justify-center text-center">
                         <FaClock className="text-primary mb-2" size={20} />
-                        <span className="text-xs font-bold text-gray-400 uppercase">Climb Period</span>
-                        <span className="text-sm font-extrabold text-deep-charcoal mt-1">{route.duration}</span>
+                        <span className="text-xs font-bold text-gray-400 uppercase">
+                          Climb Period
+                        </span>
+                        <span className="text-sm font-extrabold text-deep-charcoal mt-1">
+                          {route.duration}
+                        </span>
                       </div>
                     </div>
                   </div>
@@ -282,7 +323,11 @@ const KilimanjaroRouteDetailPage: React.FC = () => {
 
               {/* PANEL 2: DAILY ITINERARY */}
               {activeTab === "itinerary" && (
-                <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} className="flex flex-col md:flex-row gap-8">
+                <motion.div
+                  initial={{ opacity: 0 }}
+                  animate={{ opacity: 1 }}
+                  className="flex flex-col md:flex-row gap-8"
+                >
                   {/* Daily Selection Tabs */}
                   <div className="flex md:flex-col gap-2 overflow-x-auto md:w-32 border-b md:border-b-0 md:border-r border-gray-150 pb-4 md:pb-0 shrink-0 scrollbar-none">
                     {route.itinerary.map((day, idx) => (
@@ -295,7 +340,13 @@ const KilimanjaroRouteDetailPage: React.FC = () => {
                             : "text-muted-grey hover:bg-gray-100 hover:text-deep-charcoal"
                         }`}
                       >
-                        Day {day.day === 0 ? "Arr" : day.day === route.itinerary.length - 1 && day.day !== 0 ? "Dep" : day.day}
+                        Day{" "}
+                        {day.day === 0
+                          ? "Arr"
+                          : day.day === route.itinerary.length - 1 &&
+                              day.day !== 0
+                            ? "Dep"
+                            : day.day}
                       </button>
                     ))}
                   </div>
@@ -304,7 +355,9 @@ const KilimanjaroRouteDetailPage: React.FC = () => {
                   <div className="grow space-y-6">
                     <div>
                       <span className="text-xs font-extrabold text-primary uppercase tracking-widest">
-                        {route.itinerary[activeDay].day === 0 ? "Arrival / Briefing" : `Day ${route.itinerary[activeDay].day} Detail`}
+                        {route.itinerary[activeDay].day === 0
+                          ? "Arrival / Briefing"
+                          : `Day ${route.itinerary[activeDay].day} Detail`}
                       </span>
                       <h4 className="text-2xl font-black text-deep-charcoal mt-1">
                         {route.itinerary[activeDay].title}
@@ -316,7 +369,10 @@ const KilimanjaroRouteDetailPage: React.FC = () => {
                     </p>
 
                     {/* Stats grid for active day */}
-                    {(route.itinerary[activeDay].distance_km || route.itinerary[activeDay].terrain || route.itinerary[activeDay].elevation_end_m || route.itinerary[activeDay].ascent) && (
+                    {(route.itinerary[activeDay].distance_km ||
+                      route.itinerary[activeDay].terrain ||
+                      route.itinerary[activeDay].elevation_end_m ||
+                      route.itinerary[activeDay].ascent) && (
                       <div className="grid grid-cols-2 sm:grid-cols-3 gap-4 border-t border-gray-100 pt-6">
                         {/* Distance */}
                         {route.itinerary[activeDay].distance_km && (
@@ -325,9 +381,12 @@ const KilimanjaroRouteDetailPage: React.FC = () => {
                               <IoWalkSharp size={18} />
                             </div>
                             <div>
-                              <div className="text-[10px] text-gray-400 font-bold uppercase">Distance</div>
+                              <div className="text-[10px] text-gray-400 font-bold uppercase">
+                                Distance
+                              </div>
                               <div className="text-sm font-extrabold text-deep-charcoal">
-                                {route.itinerary[activeDay].distance_km} km / {route.itinerary[activeDay].distance_mi} mi
+                                {route.itinerary[activeDay].distance_km} km /{" "}
+                                {route.itinerary[activeDay].distance_mi} mi
                               </div>
                             </div>
                           </div>
@@ -340,7 +399,9 @@ const KilimanjaroRouteDetailPage: React.FC = () => {
                               <FaClock size={16} />
                             </div>
                             <div>
-                              <div className="text-[10px] text-gray-400 font-bold uppercase">Trek Duration</div>
+                              <div className="text-[10px] text-gray-400 font-bold uppercase">
+                                Trek Duration
+                              </div>
                               <div className="text-sm font-extrabold text-deep-charcoal">
                                 {route.itinerary[activeDay].duration_hours} hrs
                               </div>
@@ -355,7 +416,9 @@ const KilimanjaroRouteDetailPage: React.FC = () => {
                               <FaMountain size={16} />
                             </div>
                             <div>
-                              <div className="text-[10px] text-gray-400 font-bold uppercase">Terrain</div>
+                              <div className="text-[10px] text-gray-400 font-bold uppercase">
+                                Terrain
+                              </div>
                               <div className="text-sm font-extrabold text-deep-charcoal truncate max-w-[140px]">
                                 {route.itinerary[activeDay].terrain}
                               </div>
@@ -370,9 +433,13 @@ const KilimanjaroRouteDetailPage: React.FC = () => {
                               <FaMountain size={16} />
                             </div>
                             <div>
-                              <div className="text-[10px] text-gray-400 font-bold uppercase">Start Elev</div>
+                              <div className="text-[10px] text-gray-400 font-bold uppercase">
+                                Start Elev
+                              </div>
                               <div className="text-sm font-extrabold text-deep-charcoal">
-                                {route.itinerary[activeDay].elevation_start_m}m ({route.itinerary[activeDay].elevation_start_ft}ft)
+                                {route.itinerary[activeDay].elevation_start_m}m
+                                ({route.itinerary[activeDay].elevation_start_ft}
+                                ft)
                               </div>
                             </div>
                           </div>
@@ -385,9 +452,12 @@ const KilimanjaroRouteDetailPage: React.FC = () => {
                               <FaMountain size={16} />
                             </div>
                             <div>
-                              <div className="text-[10px] text-gray-400 font-bold uppercase">End Elev</div>
+                              <div className="text-[10px] text-gray-400 font-bold uppercase">
+                                End Elev
+                              </div>
                               <div className="text-sm font-extrabold text-deep-charcoal">
-                                {route.itinerary[activeDay].elevation_end_m}m ({route.itinerary[activeDay].elevation_end_ft}ft)
+                                {route.itinerary[activeDay].elevation_end_m}m (
+                                {route.itinerary[activeDay].elevation_end_ft}ft)
                               </div>
                             </div>
                           </div>
@@ -400,7 +470,9 @@ const KilimanjaroRouteDetailPage: React.FC = () => {
                               <FaCampground size={16} />
                             </div>
                             <div>
-                              <div className="text-[10px] text-gray-400 font-bold uppercase">Lodging</div>
+                              <div className="text-[10px] text-gray-400 font-bold uppercase">
+                                Lodging
+                              </div>
                               <div className="text-sm font-extrabold text-deep-charcoal truncate max-w-[140px]">
                                 {route.itinerary[activeDay].accommodation}
                               </div>
@@ -418,9 +490,24 @@ const KilimanjaroRouteDetailPage: React.FC = () => {
                           Summit Ascent Details
                         </h5>
                         <p className="text-xs text-muted-grey font-semibold leading-relaxed">
-                          The final climb begins around midnight.
-                          Terrain: {route.itinerary[activeDay].ascent?.terrain || "Scree & ice/snow"}.
-                          Ascending from {route.itinerary[activeDay].ascent?.elevation_start_m}m ({route.itinerary[activeDay].ascent?.elevation_start_ft}ft) to {route.itinerary[activeDay].ascent?.elevation_end_m}m ({route.itinerary[activeDay].ascent?.elevation_end_ft}ft) over {route.itinerary[activeDay].ascent?.duration_hours} hours.
+                          The final climb begins around midnight. Terrain:{" "}
+                          {route.itinerary[activeDay].ascent?.terrain ||
+                            "Scree & ice/snow"}
+                          . Ascending from{" "}
+                          {route.itinerary[activeDay].ascent?.elevation_start_m}
+                          m (
+                          {
+                            route.itinerary[activeDay].ascent
+                              ?.elevation_start_ft
+                          }
+                          ft) to{" "}
+                          {route.itinerary[activeDay].ascent?.elevation_end_m}m
+                          ({route.itinerary[activeDay].ascent?.elevation_end_ft}
+                          ft) over{" "}
+                          {
+                            route.itinerary[activeDay].ascent?.duration_hours
+                          }{" "}
+                          hours.
                         </p>
                       </div>
                     )}
@@ -430,7 +517,11 @@ const KilimanjaroRouteDetailPage: React.FC = () => {
 
               {/* PANEL 3: PRICING & INCLUSIONS */}
               {activeTab === "pricing" && (
-                <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} className="space-y-8">
+                <motion.div
+                  initial={{ opacity: 0 }}
+                  animate={{ opacity: 1 }}
+                  className="space-y-8"
+                >
                   {/* {route.pricing && (
                     <div>
                       <h3 className="text-2xl font-black text-deep-charcoal mb-4 flex items-center gap-2">
@@ -465,12 +556,19 @@ const KilimanjaroRouteDetailPage: React.FC = () => {
                         <FaCheckCircle /> Included in Package
                       </h4>
                       <ul className="space-y-3.5">
-                        {Object.values(route.included).flat().map((inc, i) => (
-                          <li key={i} className="text-xs font-semibold text-gray-600 flex items-start gap-2 leading-relaxed">
-                            <span className="text-emerald-500 shrink-0 mt-0.5">•</span>
-                            {inc}
-                          </li>
-                        ))}
+                        {Object.values(route.included)
+                          .flat()
+                          .map((inc, i) => (
+                            <li
+                              key={i}
+                              className="text-xs font-semibold text-gray-600 flex items-start gap-2 leading-relaxed"
+                            >
+                              <span className="text-emerald-500 shrink-0 mt-0.5">
+                                •
+                              </span>
+                              {inc}
+                            </li>
+                          ))}
                       </ul>
                     </div>
 
@@ -480,8 +578,13 @@ const KilimanjaroRouteDetailPage: React.FC = () => {
                       </h4>
                       <ul className="space-y-3.5">
                         {route.excluded.map((exc, i) => (
-                          <li key={i} className="text-xs font-semibold text-gray-600 flex items-start gap-2 leading-relaxed">
-                            <span className="text-rose-500 shrink-0 mt-0.5">•</span>
+                          <li
+                            key={i}
+                            className="text-xs font-semibold text-gray-600 flex items-start gap-2 leading-relaxed"
+                          >
+                            <span className="text-rose-500 shrink-0 mt-0.5">
+                              •
+                            </span>
                             {exc}
                           </li>
                         ))}
@@ -493,14 +596,21 @@ const KilimanjaroRouteDetailPage: React.FC = () => {
 
               {/* PANEL 4: PREP & SAFETY */}
               {activeTab === "prep" && (
-                <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} className="space-y-8">
+                <motion.div
+                  initial={{ opacity: 0 }}
+                  animate={{ opacity: 1 }}
+                  className="space-y-8"
+                >
                   <div>
                     <h3 className="text-2xl font-black text-deep-charcoal mb-4 flex items-center gap-2">
                       <MdOutlineSecurity className="text-primary" />
                       Medical & Mountain Safety
                     </h3>
                     <p className="text-muted-grey text-sm font-semibold leading-relaxed mb-6">
-                      Safety is our primary objective. Our team performs daily medical checks using pulse oximeters, assesses acute mountain sickness (AMS) symptom cards, and carries emergency oxygen systems.
+                      Safety is our primary objective. Our team performs daily
+                      medical checks using pulse oximeters, assesses acute
+                      mountain sickness (AMS) symptom cards, and carries
+                      emergency oxygen systems.
                     </p>
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                       <div className="p-4 bg-gray-50 border border-gray-150 rounded-2xl flex items-start gap-3">
@@ -508,9 +618,12 @@ const KilimanjaroRouteDetailPage: React.FC = () => {
                           <FaUserShield size={14} />
                         </div>
                         <div>
-                          <h5 className="font-extrabold text-sm text-deep-charcoal">WFR-Trained Guides</h5>
+                          <h5 className="font-extrabold text-sm text-deep-charcoal">
+                            WFR-Trained Guides
+                          </h5>
                           <p className="text-xs text-muted-grey mt-1 font-semibold leading-relaxed">
-                            Every lead guide is a Wilderness First Responder certified professional.
+                            Every lead guide is a Wilderness First Responder
+                            certified professional.
                           </p>
                         </div>
                       </div>
@@ -519,44 +632,19 @@ const KilimanjaroRouteDetailPage: React.FC = () => {
                           <FaUtensils size={14} />
                         </div>
                         <div>
-                          <h5 className="font-extrabold text-sm text-deep-charcoal">Nutritious Diet</h5>
+                          <h5 className="font-extrabold text-sm text-deep-charcoal">
+                            Nutritious Diet
+                          </h5>
                           <p className="text-xs text-muted-grey mt-1 font-semibold leading-relaxed">
-                            Three fresh cooked meals daily, rich in carbs and protein, designed for high-altitude energy.
+                            Three fresh cooked meals daily, rich in carbs and
+                            protein, designed for high-altitude energy.
                           </p>
                         </div>
                       </div>
                     </div>
                   </div>
-
-                  {route.tipping_guide && (
-                    <div className="border-t border-gray-100 pt-8">
-                      <h3 className="text-2xl font-black text-deep-charcoal mb-4">Mountain Tipping Guide</h3>
-                      <p className="text-muted-grey text-sm font-semibold leading-relaxed mb-6">
-                        Tipping the mountain crew is standard custom in Tanzania. Tips are collected as a group pool at the end of the climb during the gate ceremony.
-                      </p>
-                      <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-                        <div className="p-4 bg-gray-50 border border-gray-150 rounded-2xl flex flex-col items-center">
-                          <span className="text-[10px] text-gray-400 font-bold uppercase">Lead Guide</span>
-                          <span className="text-xl font-black text-deep-charcoal mt-1">${route.tipping_guide.lead_guide_per_day} / day</span>
-                        </div>
-                        <div className="p-4 bg-gray-50 border border-gray-150 rounded-2xl flex flex-col items-center">
-                          <span className="text-[10px] text-gray-400 font-bold uppercase">Assistant Guide</span>
-                          <span className="text-xl font-black text-deep-charcoal mt-1">${route.tipping_guide.assistant_guide_per_day} / day</span>
-                        </div>
-                        <div className="p-4 bg-gray-50 border border-gray-150 rounded-2xl flex flex-col items-center">
-                          <span className="text-[10px] text-gray-400 font-bold uppercase">Head Cook</span>
-                          <span className="text-xl font-black text-deep-charcoal mt-1">${route.tipping_guide.cook_per_day} / day</span>
-                        </div>
-                        <div className="p-4 bg-gray-50 border border-gray-150 rounded-2xl flex flex-col items-center">
-                          <span className="text-[10px] text-gray-400 font-bold uppercase">Porters (Each)</span>
-                          <span className="text-xl font-black text-deep-charcoal mt-1">${route.tipping_guide.porter_per_day} / day</span>
-                        </div>
-                      </div>
-                    </div>
-                  )}
                 </motion.div>
               )}
-
             </div>
           </div>
 
@@ -564,16 +652,21 @@ const KilimanjaroRouteDetailPage: React.FC = () => {
           <div className="lg:col-span-1">
             <div className="bg-white border border-muted-grey rounded-3xl p-6 md:p-8 shadow-lg sticky top-28 space-y-6">
               <div>
-                <h4 className="text-xl font-black text-deep-charcoal">Book Your Expedition</h4>
+                <h4 className="text-xl font-black text-deep-charcoal">
+                  Book Your Expedition
+                </h4>
                 <p className="text-xs text-muted-grey font-semibold mt-1.5 leading-relaxed">
-                  Ready to stand on top of Africa? Inquire about the {route.title} and receive a customized quote.
+                  Ready to stand on top of Africa? Inquire about the{" "}
+                  {route.title} and receive a customized quote.
                 </p>
               </div>
 
               {/* Inquiry form */}
               <div className="space-y-4">
                 <div className="flex flex-col gap-1.5">
-                  <label className="text-[10px] text-gray-400 font-extrabold uppercase tracking-wider">Trek Route</label>
+                  <label className="text-[10px] text-gray-400 font-extrabold uppercase tracking-wider">
+                    Trek Route
+                  </label>
                   <input
                     type="text"
                     disabled
@@ -583,7 +676,9 @@ const KilimanjaroRouteDetailPage: React.FC = () => {
                 </div>
 
                 <div className="flex flex-col gap-1.5">
-                  <label className="text-[10px] text-gray-400 font-extrabold uppercase tracking-wider">Preferred Month</label>
+                  <label className="text-[10px] text-gray-400 font-extrabold uppercase tracking-wider">
+                    Preferred Month
+                  </label>
                   <select className="w-full bg-gray-50 border border-gray-200 rounded-xl px-4 py-2.5 font-bold text-xs text-deep-charcoal focus:outline-none cursor-pointer">
                     <option>January</option>
                     <option>February</option>
@@ -598,7 +693,9 @@ const KilimanjaroRouteDetailPage: React.FC = () => {
                 </div>
 
                 <div className="flex flex-col gap-1.5">
-                  <label className="text-[10px] text-gray-400 font-extrabold uppercase tracking-wider">Group Size</label>
+                  <label className="text-[10px] text-gray-400 font-extrabold uppercase tracking-wider">
+                    Group Size
+                  </label>
                   <select className="w-full bg-gray-50 border border-gray-200 rounded-xl px-4 py-2.5 font-bold text-xs text-deep-charcoal focus:outline-none cursor-pointer">
                     <option>1 Climber (Solo)</option>
                     <option>2 - 3 Climbers</option>
@@ -611,7 +708,7 @@ const KilimanjaroRouteDetailPage: React.FC = () => {
               {/* Book buttons */}
               <button
                 onClick={() => {
-                  const url = `https://wa.me/255762000000?text=Hi!%20I'm%20interested%20in%20booking%20the%20${encodeURIComponent(route.title)}%20(${route.duration}).`;
+                  const url = `https://wa.me/255748157630?text=Hi!%20I'm%20interested%20in%20booking%20the%20${encodeURIComponent(route.title)}%20(${route.duration}).`;
                   window.open(url, "_blank");
                 }}
                 className="w-full py-3.5 bg-secondary hover:bg-secondary-dark text-white font-extrabold text-xs uppercase tracking-wider rounded-xl transition shadow-md flex items-center justify-center gap-2 cursor-pointer"
@@ -625,7 +722,6 @@ const KilimanjaroRouteDetailPage: React.FC = () => {
               </div>
             </div>
           </div>
-
         </div>
       </section>
 

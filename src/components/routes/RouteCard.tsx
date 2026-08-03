@@ -1,7 +1,9 @@
 import React from "react";
 import { motion } from "motion/react";
+import { useNavigate } from "react-router";
 
 interface RouteCardProps {
+  id: string;
   name: string;
   duration: string;
   difficulty: string;
@@ -10,14 +12,18 @@ interface RouteCardProps {
 }
 
 const RouteCard: React.FC<RouteCardProps> = ({
+  id,
   name,
   duration,
   difficulty,
   description,
   image,
 }) => {
+  const navigate = useNavigate();
+
   return (
     <motion.div
+      onClick={() => navigate(`/routes/${id}`)}
       className="relative group overflow-hidden rounded-2xl h-[400px] w-full cursor-pointer"
       whileHover={{ y: -10 }}
       transition={{ type: "spring", stiffness: 300, damping: 20 }}

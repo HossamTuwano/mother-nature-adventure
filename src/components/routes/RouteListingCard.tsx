@@ -29,7 +29,7 @@ const RouteListingCard: React.FC<RouteListingCardProps> = ({
   images = [
     "", // Will fall back to a beautiful SVG or gradient placeholder
     "",
-    ""
+    "",
   ],
   travelStyle = "Scenic Trekking, High-Altitude Adventure & Gradual Acclimatisation",
   languages = ["English"],
@@ -51,8 +51,8 @@ const RouteListingCard: React.FC<RouteListingCardProps> = ({
       idx === 0
         ? "1507525428034-b723cf961d3e" // beautiful scenic beach/nature
         : idx === 1
-        ? "1464822759023-fed622ff2c3b" // mountain
-        : "1506744038136-46273834b3fb" // valley
+          ? "1464822759023-fed622ff2c3b" // mountain
+          : "1506744038136-46273834b3fb" // valley
     }?auto=format&fit=crop&w=600&q=80`;
   });
 
@@ -78,7 +78,6 @@ const RouteListingCard: React.FC<RouteListingCardProps> = ({
 
       {/* Main Container */}
       <div className="p-6 md:p-8 flex flex-col lg:flex-row gap-8">
-        
         {/* Left Column (Details + Image) */}
         <div className="w-full lg:w-[42%] flex flex-col gap-4">
           <div className="flex flex-col gap-1.5">
@@ -88,7 +87,7 @@ const RouteListingCard: React.FC<RouteListingCardProps> = ({
             <h3 className="text-2xl font-extrabold text-deep-charcoal leading-tight tracking-tight group-hover:text-primary transition-colors duration-200">
               {title}
             </h3>
-            
+
             <div className="flex items-center gap-2 mt-1 text-sm font-medium text-gray-700">
               <div className="flex items-center justify-center w-6 h-6 rounded-full bg-primary/10 text-primary">
                 <FaUser className="text-[10px]" />
@@ -135,12 +134,13 @@ const RouteListingCard: React.FC<RouteListingCardProps> = ({
 
         {/* Right Column (Info Grid + Pricing + Action Buttons) */}
         <div className="w-full lg:w-[58%] flex flex-col justify-between relative">
-          
           {/* Top Right Duration Ribbon */}
           <div className="absolute top-0 right-0 hidden sm:block">
-            <div 
+            <div
               className="relative bg-deep-earth text-white text-[11px] font-extrabold pl-6 pr-4 py-2 uppercase tracking-widest rounded-r-lg shadow-sm"
-              style={{ clipPath: "polygon(100% 0, 0 0, 12px 50%, 0 100%, 100% 100%)" }}
+              style={{
+                clipPath: "polygon(100% 0, 0 0, 12px 50%, 0 100%, 100% 100%)",
+              }}
             >
               {durationText}
             </div>
@@ -148,7 +148,6 @@ const RouteListingCard: React.FC<RouteListingCardProps> = ({
 
           {/* Info Grid */}
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-y-6 gap-x-8 mt-2 pr-0 sm:pr-36">
-            
             {/* Mobile-only duration tag */}
             <div className="sm:hidden col-span-1">
               <span className="inline-block bg-deep-earth/10 text-deep-earth text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-wider">
@@ -198,7 +197,6 @@ const RouteListingCard: React.FC<RouteListingCardProps> = ({
 
           {/* Bottom Row (Price & Actions) */}
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-6">
-            
             {/* Pricing Details */}
             <div className="flex flex-col gap-1">
               <span className="text-2xl font-black text-deep-charcoal tracking-tight">
@@ -228,11 +226,8 @@ const RouteListingCard: React.FC<RouteListingCardProps> = ({
                 Customize Quotes
               </motion.button>
             </div>
-
           </div>
-
         </div>
-
       </div>
     </motion.div>
   );

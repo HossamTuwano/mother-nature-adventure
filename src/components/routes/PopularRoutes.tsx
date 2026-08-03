@@ -2,38 +2,23 @@ import React from "react";
 import { motion } from "motion/react";
 import { useNavigate } from "react-router";
 import RouteCard from "./RouteCard";
+import kilimanjaroRoutes from "../../../kilimanjaro-routes.json";
 
 const CDN_URL = import.meta.env.VITE_CDN_URL;
 
-const routesData = [
-  {
-    name: "Machame Route",
-    duration: "7 Days",
-    difficulty: "Hard",
-    description:
-      "The most popular route, offering stunning scenery and a good climb rate for acclimatization.",
-    image: `${CDN_URL}/src/assets/img/kili-1.jpg`,
-  },
-  {
-    name: "Marangu Route",
-    duration: "5-6 Days",
-    difficulty: "Moderate",
-    description:
-      "The only route with hut accommodations, making it a more comfortable experience.",
-    image: `${CDN_URL}/src/assets/img/kili-2.jpg`,
-  },
-  {
-    name: "Lemosho Route",
-    duration: "8 Days",
-    difficulty: "Moderate",
-    description:
-      "A more scenic and remote route, providing a gradual ascent for better acclimatization.",
-    image: `${CDN_URL}/src/assets/img/kili-3.jpg`,
-  },
-];
-
 const PopularRoutes: React.FC = () => {
   const navigate = useNavigate();
+  
+  // Get top 3 routes from the JSON data to maintain design consistency
+  const topRoutes = kilimanjaroRoutes.slice(0, 3).map(route => ({
+    id: route.id,
+    name: route.title,
+    duration: route.duration,
+    difficulty: route.difficulty,
+    description: route.description,
+    image: route.imageSrc ? `${CDN_URL}/src${route.imageSrc}` : `${CDN_URL}/src/assets/img/machame.jpg`,
+  }));
+
   return (
     <section className="relative py-20 px-6 w-full overflow-hidden">
       {/* Background Pattern Container */}
@@ -79,9 +64,9 @@ const PopularRoutes: React.FC = () => {
 
         {/* Routes Grid */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
-          {routesData.map((route, index) => (
+          {topRoutes.map((route, index) => (
             <motion.div
-              key={route.name}
+              key={route.id}
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
